@@ -989,6 +989,8 @@
 			<Criteria>DLC_Macedon_Persia</Criteria>
 			<Criteria>Byzantium_Gaul</Criteria>
 			<Criteria>GranColombia_Maya</Criteria>
+			<File>sql/BBG_Expanded/Austria_Front.sql</File>
+			<File>sql/BBG_Expanded/Austria.sql</File>
 			<File>sql/BBG_Expanded/Vercingetorix.sql</File>
 			<File>sql/BBG_Expanded/Olympia.sql</File>
 			<File>sql/BBG_Expanded/Thule.sql</File>
@@ -1004,6 +1006,7 @@
 			<File>sql/BBG_Expanded/Finland.sql</File>
 			<File>sql/BBG_Expanded/Malaysia.sql</File>
 			<File>sql/BBG_Expanded/Switzerland.sql</File>
+			<File>sql/BBG_Expanded/TainoAnacaona.sql</File>
 		</UpdateDatabase>
 		<!-- I don't know how to do an OR -->
 		<UpdateDatabase id="BBG_Expanded_Release">
@@ -1016,6 +1019,8 @@
 			<Criteria>DLC_Macedon_Persia</Criteria>
 			<Criteria>Byzantium_Gaul</Criteria>
 			<Criteria>GranColombia_Maya</Criteria>
+			<File>sql/BBG_Expanded/Austria_Front.sql</File>
+			<File>sql/BBG_Expanded/Austria.sql</File>
 			<File>sql/BBG_Expanded/Vercingetorix.sql</File>
 			<File>sql/BBG_Expanded/Olympia.sql</File>
 			<File>sql/BBG_Expanded/Thule.sql</File>
@@ -1031,6 +1036,7 @@
 			<File>sql/BBG_Expanded/Finland.sql</File>
 			<File>sql/BBG_Expanded/Malaysia.sql</File>
 			<File>sql/BBG_Expanded/Switzerland.sql</File>
+			<File>sql/BBG_Expanded/TainoAnacaona.sql</File>
 		</UpdateDatabase>
 
 		<UpdateDatabase>

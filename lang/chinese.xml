@@ -8638,5 +8638,1500 @@
 		<Replace Tag="LOC_GOVERNMENT_JFD_POLIS_LEADER_TITLE_LIME_THULE_DAVE" Language="zh_Hans_CN"><Text>伊利图约克</Text></Replace>
 		<Replace Tag="LOC_GOVERNMENT_JFD_POLIS_LEADER_TITLE_LEU_ARGENTINA" Language="zh_Hans_CN"><Text>市长</Text></Replace>
 		<Replace Tag="LOC_GOVERNMENT_JFD_POLIS_LEADER_TITLE_LEU_ARGENTINA_FEMININE" Language="zh_Hans_CN"><Text>女市长</Text></Replace>
+	
+		<!-- ===== 奥地利 (BBG 中文) ===== -->
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_MER_CROWNLANDS_NAME" Language="zh_Hans_CN">
+		            <Text>政治联姻</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_MER_CROWNLANDS_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>每次建成市政广场建筑时，获得一位专属的外交官伟人，能够吞并已宗主的城邦，且与其他文明的 [ICON_CAPITAL] 首都相邻时，每回合+1 [ICON_FAVOR] 外交支持。。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_NAME" Language="zh_Hans_CN">
+		            <Text>特蕾西亚改革</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_LEADER_MER_THERESIAN_REFORM_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>已就职的 [ICON_GOVERNOR] 总督提供以下加成：[NEWLINE][ICON_BULLET]每回合+1 [ICON_INFLUENCEPERTURN] 影响力点数[NEWLINE][ICON_BULLET]建造区域时+15% [ICON_PRODUCTION] 生产力[NEWLINE][ICON_BULLET]生产单位时+15% [ICON_PRODUCTION] 生产力。[NEWLINE][NEWLINE]若 [ICON_CAPITAL] 首都中已建成对应区域，则所有该类型 [ICON_DISTRICT] 特色区域（首都除外）提供+1 [ICON_HOUSING] 住房。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_UNIT_MER_GRENZER_NAME" Language="zh_Hans_CN">
+		            <Text>边防军</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_UNIT_MER_GRENZER_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>奥地利工业时代特色侦察单位，替代游骑兵。[NEWLINE][NEWLINE]基础远程战斗力 [ICON_STRENGTH] +5。位于友方领土3格范围内时+5 [ICON_STRENGTH] 战斗力。拥有控制区。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_MODIFIER_MER_GRENZER_NEAR_TERRITORY_DESC" Language="zh_Hans_CN">
+					<Text>+5 [ICON_STRENGTH] 战斗力(军事边区)</Text>
+				</Replace>
+
+		<Replace Tag="LOC_UNIT_GREAT_DIPLOMAT_NAME" Language="zh_Hans_CN">
+		            <Text>大外交官</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_UNIT_GREAT_DIPLOMAT_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>奥地利特色伟人。可吞并一个你已宗主的城邦。[NEWLINE]与其他文明的 [ICON_CAPITAL] 首都相邻时，每回合+1 [ICON_FAVOR] 外交支持。该效果可叠加。[NEWLINE]每当建成市政广场建筑时，获得一位大外交官。</Text>
+		        </Replace>
+
+		<Row Tag="LOC_BBG_DIPLOMAT_PASSIVE" Language="zh_Hans_CN">
+					<Text>与其他文明的 [ICON_CAPITAL] 首都相邻时，每回合+1 [ICON_FAVOR] 外交支持。</Text>
+				</Row>
+
+		<Replace Tag="LOC_BUILDING_MER_COFFEE_HOUSE_NAME" Language="zh_Hans_CN">
+		            <Text>咖啡馆</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BUILDING_MER_COFFEE_HOUSE_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>奥地利特色建筑，替代动物园，解锁于“启蒙运动”市政。所在城市的每个 [ICON_DISTRICT] 特色区域提供+1 [ICON_SCIENCE] 科技值和+1 [ICON_CULTURE] 文化值。为6格范围内的城市提供+2 [ICON_AMENITIES] 宜居度。拥有3个巨作槽位，当巨作来自不同的 [ICON_GREATPERSON] 伟人时，获得 [ICON_THEMEBONUS_ACTIVE] 主题化加成。建造花费更低。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_CVS_TAINO_UA_NAME" Language="zh_Hans_CN">
+		            <Text>瓜蒂亚奥</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_CVS_TAINO_UA_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>提供 [ICON_GREATPERSON] 伟人点数的政策卡，为拥有对应 [ICON_DISTRICT] 特色区域的城市提供+2 [ICON_FOOD] 食物，且该区域中的每个建筑额外提供+1 [ICON_FOOD] 食物。[NEWLINE][NEWLINE][ICON_GOVERNMENT] 政体中每有一个外交政策槽位，拥有巴泰球场的城市+1 [ICON_AMENITIES] 宜居度。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_LEADER_CVS_ANACAONA_UA_NAME" Language="zh_Hans_CN">
+					<Text>金色之花</Text>
+				</Replace>
+
+		<Replace Tag="LOC_TRAIT_LEADER_CVS_ANACAONA_UA_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>解锁"政治哲学"市政后，每个选择的时代着力点会提供一个不同类型的政策槽位：[NEWLINE][ICON_BULLET]军事政策：鼓噪而进、全民皆兵和机器人大战[NEWLINE][ICON_BULLET]经济政策：自由探索、货币改革和漫天繁星[NEWLINE][ICON_BULLET]外交政策：百花齐放、此处有龙和兵不厌诈[NEWLINE][ICON_BULLET]通配政策：雄伟壮丽、滚滚蒸汽和愿你在此[NEWLINE][NEWLINE]快乐的城市+5% [ICON_GOLD] 金币（欣喜若狂的城市提升至+10%，极度兴奋的城市提升至+15%）。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_UNIT_CVS_TAINO_UU_NAME" Language="zh_Hans_CN">
+		            <Text>马卡纳武士</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_UNIT_CVS_TAINO_UU_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>泰诺远古时代特色侦察单位，替代勇士。[NEWLINE][NEWLINE]升级后保留其 [ICON_PROMOTION] 侦察单位升级。[ICON_MOVEMENT] 移动力+1，视野+1，[ICON_STRENGTH] 基础战斗力-5，对抗基础战斗力更高的单位时+5 [ICON_STRENGTH] 战斗力。[NEWLINE][NEWLINE]击杀单位时，获得其基础 [ICON_STRENGTH] 战斗力50%的 [ICON_FAITH] 信仰值（标准速度下）。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_ABILITY_CVS_TAINO_UU_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>击杀单位时，获得其基础 [ICON_STRENGTH] 战斗力50%的 [ICON_FAITH] 信仰值（标准速度下）。</Text>
+		        </Replace>
+
+		<Row Tag="LOC_BBG_ABILITY_CVS_TAINO_UU_AGAINST_STRONGER_UNITS" Language="zh_Hans_CN">
+		            <Text>对抗基础战斗力更高的单位时+5战斗力</Text>
+		        </Row>
+
+		<Row Tag="LOC_BBG_ABILITY_CVS_TAINO_UU_AGAINST_STRONGER_UNITS_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>对抗基础战斗力更高的单位时+5 [ICON_STRENGTH] 战斗力。</Text>
+		        </Row>
+
+		<Replace Tag="LOC_DISTRICT_CVS_TAINO_UI_NAME" Language="zh_Hans_CN">
+		            <Text>巴泰球场</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DISTRICT_CVS_TAINO_UI_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>泰诺特色区域，替代娱乐中心。[NEWLINE][NEWLINE]每个相邻的商业中心额外提供+2 [ICON_PRODUCTION] 生产力和+3 [ICON_GOLD] 金币，每个相邻的港口额外提供+4 [ICON_PRODUCTION] 生产力和+6 [ICON_GOLD] 金币。[NEWLINE][NEWLINE]允许启动专属项目，该项目产出 [ICON_FAITH] 信仰值，并在完成时提供 [ICON_GREATWRITER] 大作家、[ICON_GREATARTIST] 大艺术家和 [ICON_GREATMUSICIAN] 大音乐家点数，相比剧院广场项目会额外提供20% [ICON_GREATWRITER] 大作家点数。[NEWLINE]竞技场拥有2个巨作槽位。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BBG_PRODUCTION_TAINO_COMMERCIAL_HUB" Language="zh_Hans_CN">
+		            <Text>相邻商业中心：+{1_num} [ICON_PRODUCTION] 生产力。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BBG_PRODUCTION_TAINO_HARBOR" Language="zh_Hans_CN">
+		            <Text>相邻港口：+{1_num} [ICON_PRODUCTION] 生产力。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BBG_GOLD_TAINO_COMMERCIAL_HUB" Language="zh_Hans_CN">
+		            <Text>相邻商业中心：+{1_num} [ICON_GOLD] 金币。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BBG_GOLD_TAINO_HARBOR" Language="zh_Hans_CN">
+		            <Text>相邻港口： +{1_num} [ICON_GOLD] 金币。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BBG_TAINO_THEATRE_CULTURE" Language="zh_Hans_CN">
+		            <Text>相邻巴泰球场：+{1_num} [ICON_CULTURE] 文化值。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PROJECT_CVS_TAINO_UP_NAME" Language="zh_Hans_CN">
+		            <Text>阿雷托</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PROJECT_CVS_TAINO_UP_SHORTNAME" Language="zh_Hans_CN">
+		            <Text>阿雷托</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BUILDING_CVS_TAINO_UP_DUMMY_NAME" Language="zh_Hans_CN">
+		            <Text>阿雷托</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PROJECT_CVS_TAINO_UP_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>泰诺专属项目，仅可在巴泰球场启动。每回合将30% [ICON_PRODUCTION] 生产力转化为 [ICON_FAITH] 信仰值。完成时提供 [ICON_GREATWRITER] 大作家、[ICON_GREATARTIST] 大艺术家和 [ICON_GREATMUSICIAN] 大音乐家点数，相比剧院广场项目会额外提供20% [ICON_GREATWRITER] 大作家点数。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_IMPROVEMENT_CVS_ANACAONA_UI_NAME" Language="zh_Hans_CN">
+					<Text>科努科</Text>
+				</Replace>
+
+		<Replace Tag="LOC_IMPROVEMENT_CVS_ANACAONA_UI_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>泰诺特色改良设施。[NEWLINE][NEWLINE]+1 [ICON_CULTURE] 文化值。"中世纪集市"后+1 [ICON_CULTURE] 文化值，"自然历史"后+1 [ICON_CULTURE] 文化值。[NEWLINE][NEWLINE]与加成资源或奢侈品资源相邻时获得额外加成：[NEWLINE][ICON_BULLET]平原：+1 [ICON_FOOD] 食物、 +1 [ICON_PRODUCTION] 生产力[NEWLINE][ICON_BULLET]草原：+2 [ICON_FOOD] 食物[NEWLINE][ICON_BULLET]冻土：+1 [ICON_FOOD] 食物[NEWLINE][ICON_BULLET]"重商主义"后，每相邻一个加成资源或奢侈品资源+2 [ICON_GOLD] 金币[NEWLINE][NEWLINE]必须建在与加成资源或奢侈品资源相邻的单元格上。只能建在平原、草原或冻土上。不能与另一座科努科相邻。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_MER_AUSTRIA_NAME" Language="zh_Hans_CN">
+		            <Text>奥地利</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_MER_AUSTRIA_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>奥地利</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_MER_AUSTRIA_DESCRIPTION_JFD_CIVILIZATION" Language="zh_Hans_CN">
+		            <Text>奥地利文明</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_MER_AUSTRIA_ADJECTIVE" Language="zh_Hans_CN">
+		            <Text>奥地利的</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_LEADER_MER_MARIA_THERESA_NAME" Language="zh_Hans_CN">
+					<Text>玛丽亚·特蕾西亚</Text>
+				</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_UNIT_MER_GRENZER_NAME" Language="zh_Hans_CN">
+					<Text>边防军</Text>
+				</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_UNIT_MER_GRENZER_DESCRIPTION" Language="zh_Hans_CN">
+					<Text>奥地利特色侦察单位</Text>
+				</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_BUILDING_MER_COFFEE_HOUSE_NAME" Language="zh_Hans_CN">
+		            <Text>咖啡馆</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_BUILDING_MER_COFFEE_HOUSE_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>奥地利特色建筑。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_BUILDING_THEMINGBONUS_COFFEEHOUSE" Language="zh_Hans_CN">
+		            <Text>主题加成：展出来自不同伟人的巨作时，产出翻倍。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_CLASS_AUSTRIAN_DIPLOMAT_NAME" Language="zh_Hans_CN">
+		            <Text>大外交官</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_1" Language="zh_Hans_CN">
+		            <Text>维也纳</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_2" Language="zh_Hans_CN">
+		            <Text>格拉茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_3" Language="zh_Hans_CN">
+		            <Text>萨尔茨堡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_4" Language="zh_Hans_CN">
+		            <Text>因斯布鲁克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_5" Language="zh_Hans_CN">
+		            <Text>林茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_6" Language="zh_Hans_CN">
+		            <Text>克拉根福</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_7" Language="zh_Hans_CN">
+		            <Text>圣珀尔滕</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_8" Language="zh_Hans_CN">
+		            <Text>克雷姆斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_9" Language="zh_Hans_CN">
+		            <Text>利恩茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_10" Language="zh_Hans_CN">
+		            <Text>维也纳新城</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_11" Language="zh_Hans_CN">
+		            <Text>梅尔克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_12" Language="zh_Hans_CN">
+		            <Text>费尔德基希</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_13" Language="zh_Hans_CN">
+		            <Text>菲拉赫</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_14" Language="zh_Hans_CN">
+		            <Text>布雷根茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_15" Language="zh_Hans_CN">
+		            <Text>施泰尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_16" Language="zh_Hans_CN">
+		            <Text>施瓦茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_17" Language="zh_Hans_CN">
+		            <Text>艾森施塔特</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_18" Language="zh_Hans_CN">
+		            <Text>韦尔斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_19" Language="zh_Hans_CN">
+		            <Text>圣法伊特</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_20" Language="zh_Hans_CN">
+		            <Text>尤登堡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_21" Language="zh_Hans_CN">
+		            <Text>古尔克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_22" Language="zh_Hans_CN">
+		            <Text>克洛斯特新堡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_23" Language="zh_Hans_CN">		
+		            <Text>格蒙登</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_24" Language="zh_Hans_CN">
+		            <Text>莱奥本</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_25" Language="zh_Hans_CN">
+		            <Text>基茨比厄尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_26" Language="zh_Hans_CN">
+		            <Text>恩斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_27" Language="zh_Hans_CN">
+		            <Text>多恩比恩</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_28" Language="zh_Hans_CN">
+		            <Text>弗里萨赫</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_29" Language="zh_Hans_CN">
+		            <Text>格洛格尼茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_30" Language="zh_Hans_CN">
+		            <Text>布鲁克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_31" Language="zh_Hans_CN">
+		            <Text>拉克森堡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_32" Language="zh_Hans_CN">
+		            <Text>施皮塔尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_33" Language="zh_Hans_CN">
+		            <Text>塞考</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_34" Language="zh_Hans_CN">
+		            <Text>马特斯堡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_35" Language="zh_Hans_CN">
+		            <Text>沃尔夫斯贝格</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_36" Language="zh_Hans_CN">
+		            <Text>弗赖施塔特</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MER_AUSTRIA_37" Language="zh_Hans_CN">
+		            <Text>巴德加施泰因</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_1_NAME" Language="zh_Hans_CN">
+		            <Text>托马斯·埃本多弗</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_2_NAME" Language="zh_Hans_CN">
+		            <Text>朱利奥·维斯孔蒂·博罗梅奥·阿雷塞</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_3_NAME" Language="zh_Hans_CN">
+		            <Text>伊格纳茨·冯·施图默</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_4_NAME" Language="zh_Hans_CN">
+		            <Text>弗里德里希·斐迪南·冯·博伊斯特</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_5_NAME" Language="zh_Hans_CN">
+		            <Text>鲁道夫·安东·布奥尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_6_NAME" Language="zh_Hans_CN">
+		            <Text>维克特林的约翰</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_7_NAME" Language="zh_Hans_CN">
+		            <Text>路德维希·冯·科本茨尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_8_NAME" Language="zh_Hans_CN">
+		            <Text>阿洛伊斯·冯·考尼茨-里特贝格</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_9_NAME" Language="zh_Hans_CN">
+		            <Text>路德维希·冯·帕尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_10_NAME" Language="zh_Hans_CN">
+		            <Text>巴托洛梅乌斯·冯·施图默</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_11_NAME" Language="zh_Hans_CN">
+		            <Text>约翰·阿马德乌斯·冯·图古特</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_12_NAME" Language="zh_Hans_CN">
+		            <Text>约翰·格奥尔格·冯·哈恩</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_1" Language="zh_Hans_CN">
+		            <Text>卢卡斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_2" Language="zh_Hans_CN">
+		            <Text>托比亚斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_3" Language="zh_Hans_CN">
+		            <Text>莫里茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_4" Language="zh_Hans_CN">
+		            <Text>耶格尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_5" Language="zh_Hans_CN">
+		            <Text>欧文</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_6" Language="zh_Hans_CN">
+		            <Text>西格蒙德</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_7" Language="zh_Hans_CN">
+		            <Text>塞巴斯蒂安</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_8" Language="zh_Hans_CN">
+		            <Text>路德维希</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_9" Language="zh_Hans_CN">
+		            <Text>沃尔夫冈</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MALE_10" Language="zh_Hans_CN">
+		            <Text>阿贝尔勒</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_1" Language="zh_Hans_CN">
+		            <Text>安娜</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_2" Language="zh_Hans_CN">
+		            <Text>卡莉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_3" Language="zh_Hans_CN">
+		            <Text>雅妮卡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_4" Language="zh_Hans_CN">
+		            <Text>劳拉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_5" Language="zh_Hans_CN">
+		            <Text>卡拉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_6" Language="zh_Hans_CN">
+		            <Text>特蕾莎</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_7" Language="zh_Hans_CN">
+		            <Text>薇薇卡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_8" Language="zh_Hans_CN">
+		            <Text>索菲</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_9" Language="zh_Hans_CN">
+		            <Text>莉莎</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_FEMALE_10" Language="zh_Hans_CN">
+		            <Text>法拉希尔德</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_1" Language="zh_Hans_CN">
+		            <Text>卢卡斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_2" Language="zh_Hans_CN">
+		            <Text>托比亚斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_3" Language="zh_Hans_CN">
+		            <Text>莫里茨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_4" Language="zh_Hans_CN">
+		            <Text>耶格尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_5" Language="zh_Hans_CN">
+		            <Text>欧文</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_6" Language="zh_Hans_CN">
+		            <Text>西格蒙德</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_7" Language="zh_Hans_CN">
+		            <Text>塞巴斯蒂安</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_8" Language="zh_Hans_CN">
+		            <Text>路德维希</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_9" Language="zh_Hans_CN">
+		            <Text>沃尔夫冈</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_MALE_10" Language="zh_Hans_CN">
+		            <Text>阿贝尔勒</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_1" Language="zh_Hans_CN">
+		            <Text>安娜</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_2" Language="zh_Hans_CN">
+		            <Text>卡莉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_3" Language="zh_Hans_CN">
+		            <Text>雅妮卡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_4" Language="zh_Hans_CN">
+		            <Text>劳拉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_5" Language="zh_Hans_CN">
+		            <Text>卡拉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_6" Language="zh_Hans_CN">
+		            <Text>特蕾莎</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_7" Language="zh_Hans_CN">
+		            <Text>薇薇卡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_8" Language="zh_Hans_CN">
+		            <Text>索菲</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_9" Language="zh_Hans_CN">
+		            <Text>莉莎</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_MER_AUSTRIA_MODERN_FEMALE_10" Language="zh_Hans_CN">
+		            <Text>法拉希尔德</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVINFO_MER_AUSTRIA_LOCATION" Language="zh_Hans_CN">
+		            <Text>奥地利</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_MER_AUSTRIA_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>奥地利是一个位于中欧的德语国家，以山地村庄、巴洛克建筑、帝国历史以及崎岖壮丽的阿尔卑斯山地形而闻名。其首都维也纳坐落于多瑙河畔，拥有美泉宫与霍夫堡宫等著名建筑。莫扎特、施特劳斯与弗洛伊德等历史人物都曾居住于此。奥地利其他著名地区还包括北部的波希米亚森林、特劳恩湖以及东部丘陵地带的葡萄园。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_MER_AUSTRIA_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>自1273年至1918年，奥地利长期由哈布斯堡家族及哈布斯堡-洛林家族统治。1806年，奥地利皇帝弗朗茨二世解散神圣罗马帝国，奥地利帝国随之建立，并成为德意志邦联的重要成员，直至1866年普奥战争结束。1867年，奥地利与匈牙利组成二元君主制国家——奥匈帝国。第一次世界大战结束后，奥匈帝国于1918年解体，奥地利仅保留以德语地区为核心的疆域，并一度定名为“德意志奥地利共和国”。然而，根据协约国制定的《圣日耳曼条约》，奥地利被禁止与德国统一，也不得继续使用这一名称，随后建立了奥地利第一共和国。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_MER_AUSTRIA_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>第一共和国时期，奥地利法西斯主义政府试图维持奥地利相对于德国的独立地位。时任总理恩格尔伯特·陶尔斐斯承认，大多数奥地利人在文化与民族认同上同时视自己为德国人与奥地利人，但他坚持维护国家独立。1938年，出生于奥地利的阿道夫·希特勒发动“德奥合并”，将奥地利并入纳粹德国，此举获得了相当数量奥地利民众的支持。第二次世界大战结束后，奥地利于1955年恢复独立，并建立奥地利第二共和国。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_LOADING_INFO_LEADER_MER_MARIA_THERESA" Language="zh_Hans_CN">
+		            <Text>愿上帝庇佑并守护您，玛丽亚·特蕾西亚，温德边疆的女领主、奥地利女大公。您的责任与理想，是将广阔的王冠领地联合为同一个国家，使其拥有共同的愿景与信仰。凭借外交、良政与对艺术的热爱，您的国度必将繁荣；但对奥地利而言，利剑与羽笔同样不可或缺。为了希望而进行的斗争已经开始，陛下，而它始于今日。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_AGENDA_MER_THERESA_AGENDA_NAME" Language="zh_Hans_CN">
+		            <Text>国教信仰</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_AGENDA_MER_THERESA_AGENDA_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>喜欢与自己拥有相同政体与宗教的文明，厌恶政体与宗教不同的文明。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_KUDOS_LEADER_MER_MARIA_THERESA_REASON_RELIGION" Language="zh_Hans_CN">
+		            <Text>（你们拥有相同的政体与宗教）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MODIFIER_MER_MARIA_THERESA_THERESA_AGENDA_SAME_REL_GOV" Language="zh_Hans_CN">
+		            <Text>玛丽亚·特蕾西亚赞赏你们共同的政体与宗教。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_LEADER_MER_MARIA_THERESA_REASON_NO_RELIGION" Language="zh_Hans_CN">
+		            <Text>（你们并未共享相同的政体与宗教）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MODIFIER_MER_MARIA_THERESA_THERESA_AGENDA_DIFF_REL_GOV" Language="zh_Hans_CN">
+		            <Text>玛丽亚·特蕾西亚厌恶你的政体与宗教。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_TITLE" Language="zh_Hans_CN">
+		            <Text>玛丽亚·特蕾西亚</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_SUBTITLE" Language="zh_Hans_CN">
+		            <Text>神圣罗马帝国皇后、奥地利女大公、匈牙利与克罗地亚女王</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+		            <Text>奥地利专注于城市发展，并擅长与城邦进行外交。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+		            <Text>玛丽亚·特蕾西亚领导下的奥地利专注于发展城市与首都，以获取各类加成。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_QUOTE" Language="zh_Hans_CN">
+		            <Text>“在这一切苦难与动荡之中，唯有我始终怀着孩童般的信赖，不断向上帝祈求援助。”</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>玛丽亚·特蕾西亚·瓦尔布加·阿玛利亚·克里斯蒂娜是哈布斯堡领地唯一的女性统治者，也是哈布斯堡家族最后一位直系君主。她统治着奥地利、匈牙利、克罗地亚、波希米亚、特兰西瓦尼亚、米兰、曼图亚、加利西亚与洛多梅里亚、奥属尼德兰以及帕尔马等领地。通过婚姻，她还成为洛林公爵夫人、托斯卡纳大公夫人以及神圣罗马帝国皇后。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>1740年10月，其父皇帝查理六世去世后，玛丽亚·特蕾西亚开始了长达40年的统治。查理六世曾通过1713年的《国事诏书》为她的继承权铺平道路，并在其一生中不断巩固这一安排。然而在他去世后，萨克森、普鲁士、巴伐利亚与法国均背弃了它们生前承认过的诏书。普鲁士国王腓特烈二世——他后来成为玛丽亚·特蕾西亚统治时期最主要的对手——随即入侵并夺取了富庶的哈布斯堡领地西里西亚，由此引发了奥地利王位继承战争。战争期间，尽管失去了西里西亚以及意大利的部分小块领土，玛丽亚·特蕾西亚仍成功维护了她对哈布斯堡大部分领地的统治权。后来，她又在七年战争中试图收复西里西亚，但未能成功。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_MARIA_THERESA_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>玛丽亚·特蕾西亚与其夫君神圣罗马皇帝弗朗茨一世育有十一个女儿和五个儿子，其中包括法国王后、那不勒斯与西西里王后、帕尔马公爵夫人，以及两位神圣罗马皇帝约瑟夫二世与利奥波德二世。在他们的十六名子女中，有十人活至成年。尽管人们曾预期她会将权力让渡给弗朗茨，随后又让渡给约瑟夫——二人名义上都是她在奥地利与波希米亚的共同统治者——但玛丽亚·特蕾西亚始终是一位在大臣辅佐下亲自执政的绝对君主。她批评并反对过约瑟夫的许多政策。玛丽亚·特蕾西亚深知公众形象的重要性，也懂得如何同时赢得臣民的尊敬与爱戴。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>奥地利女大公向阁下致以欢迎……哦，还是快些结束吧！我十六点还有午餐。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>请来参观我们美丽的城市吧，这里有许多值得一看的地方。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我很乐意拜访您。我已经太久没有离开自己的宫殿了。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我们应当交换一些信息。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_GREETING_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我听着呢。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我感谢您的馈赠，这会很有趣的。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我此刻不想接待任何访客。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我派出了一支使团，带来了最好的咖啡与苹果卷。希望您会喜欢，它们最适合作为谈话的开场。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>这可以接受。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我不能接受。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>开放边境将使我们的人民共同成长，也只会让我们的文化更加繁荣。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我欣然接受！我们的友谊将使双方的国度都从中受益。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我无法向像您这样卑劣的人宣称友谊。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>友谊将有益于我们所有的人民。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我想这样最好。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>您说什么？！</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>没人能说我是个不公正的女人。让我们达成协议吧！</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_KUDO_EXIT_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我赞赏您的明智决定。您很懂得如何治理国家。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_EXIT_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>您的信仰与治国之道都荒唐至极，而您的人民竟盲目地追随您。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>您是在寻求战争吗？撤走您的军队！</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我接受。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>别犯傻了。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>什么？您不会是认真的吧？！</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>您的帝国需要一位能为人民作出更坚定决断的统治者。而您并不是这样的人。（谴责你）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_MER_MARIA_THERESA_THERESA_AGENDA_DIFF_REL_GOV" Language="zh_Hans_CN">
+		            <Text>（你们拥有不同的宗教和/或政体）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>您可真是个蠢货！您的结局将迅速而悲惨。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>真遗憾事情走到了这一步。但这是您自找的。下次，请学会更明智地选择自己的言辞。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>我希望您现在对自己满意了。那些空洞的姿态，看来并没有什么东西能支撑它们。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>当然不行！</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>这真是件令人厌烦的事情。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>这个世界真是可悲！其中既无美丽，也无智慧。我几乎乐于离开它。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_MER_MARIA_THERESA_ANY" Language="zh_Hans_CN">
+		            <Text>没有了您，世界依旧会继续运转，而且会变得更好。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_CVS_TAINO_NAME" Language="zh_Hans_CN">
+		            <Text>泰诺</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_CVS_TAINO_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>泰诺文明</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_CVS_TAINO_ADJECTIVE" Language="zh_Hans_CN">
+		            <Text>泰诺的</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_LEADER_CVS_ANACAONA_NAME" Language="zh_Hans_CN">
+					<Text>阿娜卡奥娜</Text>
+				</Replace>
+
+		<Replace Tag="LOC_BUILDING_CVS_TAINO_UP_DUMMY_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>这座城市已开始举行阿雷托仪式。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_NAMED_MOUNTAIN_GUANIGUANICO" Language="zh_Hans_CN">
+		            <Text>瓜尼瓜尼科山脉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_NAMED_MOUNTAIN_BAORUCO" Language="zh_Hans_CN">
+		            <Text>巴奥鲁科山脉</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_NAMED_RIVER_ARTIBONITE" Language="zh_Hans_CN">
+		            <Text>阿蒂博尼特河</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_NAMED_RIVER_THOA" Language="zh_Hans_CN">
+		            <Text>托阿河</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_NAMED_RIVER_YAQUE" Language="zh_Hans_CN">
+		            <Text>亚克河</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_NAMED_RIVER_YUNA" Language="zh_Hans_CN">
+		            <Text>尤纳河</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_NAMED_RIVER_OZAMA" Language="zh_Hans_CN">
+		            <Text>奥萨马河</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_YAGUANA" Language="zh_Hans_CN">
+		            <Text>亚瓜纳</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUARICO" Language="zh_Hans_CN">
+		            <Text>瓜里科</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MAGUA" Language="zh_Hans_CN">
+		            <Text>马瓜</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MAGUANA" Language="zh_Hans_CN">
+		            <Text>马瓜纳</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_HIGUEY" Language="zh_Hans_CN">
+		            <Text>伊圭</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_YAUCO" Language="zh_Hans_CN">
+		            <Text>尧科</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUAYNIA" Language="zh_Hans_CN">
+		            <Text>瓜伊尼亚</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_TOA" Language="zh_Hans_CN">
+		            <Text>托阿</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_ARASIBO" Language="zh_Hans_CN">
+		            <Text>阿拉西博</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_AYMAMON" Language="zh_Hans_CN">
+		            <Text>艾马蒙</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_CAYNIABON" Language="zh_Hans_CN">
+		            <Text>凯尼阿邦</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_TURABO" Language="zh_Hans_CN">
+		            <Text>图拉博</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_SEBUCO" Language="zh_Hans_CN">
+		            <Text>塞布科</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUAYANEY" Language="zh_Hans_CN">
+		            <Text>瓜亚内伊</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUAYAMA" Language="zh_Hans_CN">
+		            <Text>瓜亚马</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_OTOAO" Language="zh_Hans_CN">
+		            <Text>奥托阿奥</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MACAO" Language="zh_Hans_CN">
+		            <Text>马考</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUAJATACA" Language="zh_Hans_CN">
+		            <Text>瓜哈塔卡</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_BAYAMON" Language="zh_Hans_CN">
+		            <Text>巴亚蒙</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUAYNABO" Language="zh_Hans_CN">
+		            <Text>瓜伊纳沃</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_YAGUECAS" Language="zh_Hans_CN">
+		            <Text>亚圭卡斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_DAGUAO" Language="zh_Hans_CN">
+		            <Text>达瓜奥</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_JAYMANIO" Language="zh_Hans_CN">
+		            <Text>海马尼奥</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_COABEY" Language="zh_Hans_CN">
+		            <Text>科阿贝伊</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_CAYEY" Language="zh_Hans_CN">
+		            <Text>卡耶伊</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_JATIBONICU" Language="zh_Hans_CN">
+		            <Text>哈蒂博尼库</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_BIEKE" Language="zh_Hans_CN">
+		            <Text>别克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_ABEYNO" Language="zh_Hans_CN">
+		            <Text>阿贝伊诺</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_HOROMICO" Language="zh_Hans_CN">
+		            <Text>奥罗米科</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_MAYGUEZ" Language="zh_Hans_CN">
+		            <Text>马伊圭斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_BARACOA" Language="zh_Hans_CN">
+		            <Text>巴拉科阿</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_CAMAGUEY" Language="zh_Hans_CN">
+		            <Text>卡马圭</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_YABUCOA" Language="zh_Hans_CN">
+		            <Text>亚武科阿</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_HAYUYA" Language="zh_Hans_CN">
+		            <Text>哈尤亚</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_CAMUY" Language="zh_Hans_CN">
+		            <Text>卡穆伊</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_BAYAMO" Language="zh_Hans_CN">
+		            <Text>巴亚莫</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_AMONA" Language="zh_Hans_CN">
+		            <Text>阿莫纳</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GONAIBO" Language="zh_Hans_CN">
+		            <Text>戈奈博</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUANTANAMO" Language="zh_Hans_CN">
+		            <Text>关塔那摩</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_ABAWANA" Language="zh_Hans_CN">
+		            <Text>阿巴瓦纳</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_GUANABO" Language="zh_Hans_CN">
+		            <Text>瓜纳沃</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITY_NAME_YAQUIMEL" Language="zh_Hans_CN">
+		            <Text>亚基梅尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_1" Language="zh_Hans_CN">
+		            <Text>阿梅罗</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_2" Language="zh_Hans_CN">
+		            <Text>艾马科</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_3" Language="zh_Hans_CN">
+		            <Text>科梅里奥</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_4" Language="zh_Hans_CN">
+		            <Text>卡哈亚</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_5" Language="zh_Hans_CN">
+		            <Text>凯曼</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_6" Language="zh_Hans_CN">
+		            <Text>卡卡塔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_7" Language="zh_Hans_CN">
+		            <Text>圭伊</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_8" Language="zh_Hans_CN">
+		            <Text>卡拉亚</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_9" Language="zh_Hans_CN">
+		            <Text>阿卡诺雷克斯</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_MALE_10" Language="zh_Hans_CN">
+		            <Text>马哈瓜</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_1" Language="zh_Hans_CN">
+		            <Text>阿娜妮</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_2" Language="zh_Hans_CN">
+		            <Text>瓜玛</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_3" Language="zh_Hans_CN">
+		            <Text>莉莲</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_4" Language="zh_Hans_CN">
+		            <Text>亚比西</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_5" Language="zh_Hans_CN">
+		            <Text>蜂鸟</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_6" Language="zh_Hans_CN">
+		            <Text>托尼娜</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_7" Language="zh_Hans_CN">
+		            <Text>尼米塔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_8" Language="zh_Hans_CN">
+		            <Text>蒂尼玛</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_9" Language="zh_Hans_CN">
+		            <Text>卡西瓜娅</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CITIZEN_CVS_TAINO_FEMALE_10" Language="zh_Hans_CN">
+		            <Text>尤伊萨</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVINFO_CVS_TAINO_LOCATION" Language="zh_Hans_CN">
+		            <Text>加勒比地区</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVINFO_CVS_TAINO_SIZE" Language="zh_Hans_CN">
+		            <Text>约20万平方公里</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVINFO_CVS_TAINO_POPULATION" Language="zh_Hans_CN">
+		            <Text>约60万至100万人</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVINFO_CVS_TAINO_CAPITAL" Language="zh_Hans_CN">
+		            <Text>多个部族首府</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>泰诺人是加勒比地区的原住民族之一。在15世纪末欧洲人抵达时，他们是古巴大部分地区、特立尼达、牙买加、伊斯帕尼奥拉岛（今海地与多米尼加共和国）以及波多黎各的主要居民。在大安的列斯群岛、北小安的列斯群岛与巴哈马群岛，他们亦被称为卢卡扬人。他们使用泰诺语——一种阿拉瓦克语族语言。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>泰诺人的祖先自南美洲进入加勒比地区，其文化与中美洲文明存在密切联系。在欧洲人到来时，泰诺人大致分为三个主要群体：西泰诺人（分布于牙买加、古巴大部分地区及巴哈马）、经典泰诺人（伊斯帕尼奥拉岛与波多黎各）以及东泰诺人（北小安的列斯群岛）。这些泰诺群体长期与南小安的列斯群岛的加勒比人发生冲突。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>1492年哥伦布抵达时，伊斯帕尼奥拉岛上共有五个泰诺酋邦与领地，每个地区均由一位最高酋长“卡西克”（Cacique）统治，并向其缴纳贡赋。Ayiti（意为“高山之地”）是泰诺人对伊斯帕尼奥拉岛的原始称呼，其名称后来在法语中保留为“海地”。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+		            <Text>安的列斯群岛最大的岛屿古巴，最初被划分为29个酋邦。许多原住民聚落后来演变为西班牙殖民城市，并保留了原有的泰诺名称，例如哈瓦那、巴塔巴诺、卡马圭、巴拉科阿与巴亚莫。“古巴”一词亦源自泰诺语，但其确切含义至今仍有争议，可能意为“肥沃土地丰饶之地”（cubao）或“伟大的地方”（coabana）。波多黎各同样划分为多个酋邦。作为泰诺民族的世袭最高领袖，卡西克能够获得大量贡赋。在西班牙征服时期，一些最大的泰诺聚居中心人口甚至超过3000人。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+		            <Text>泰诺人与邻近的加勒比民族长期敌对。后者同样源自南美洲，主要居住于小安的列斯群岛。关于这些敌对群体之间的关系，历史学界已进行了大量研究。15世纪的大部分时间里，泰诺人因加勒比人的袭击而被迫向加勒比东北方向迁移。许多妇女遭到掳掠，因此不少加勒比妇女会说泰诺语。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+		            <Text>1492年抵达巴哈马、古巴与伊斯帕尼奥拉岛的西班牙人，以及后来进入波多黎各的殖民者，在最初远征时并未携带女性。自征服者到来后，大量泰诺妇女遭到绑架，其中一些甚至沦为西班牙贸易中的商品。西班牙人在伊斯帕尼奥拉岛上对泰诺妇女的暴行十分普遍，并由此诞生了许多混血后代。研究者认为，古巴同样出现了大规模种族与文化融合，而若干印第安村落甚至一直延续至19世纪。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_7" Language="zh_Hans_CN">
+		            <Text>西班牙殖民统治几乎摧毁了泰诺文化，其中最主要的原因是泰诺人对欧洲传入的传染病缺乏免疫力。1518年12月至1519年1月间，伊斯帕尼奥拉岛爆发了有记录以来首次天花疫情。这场瘟疫夺走了近九成尚未死亡的原住民生命。战争与殖民者的残酷奴役也造成了大量死亡。到1548年时，泰诺人口已减少至不足500人。自19世纪40年代起，古巴、多米尼加共和国与波多黎各的乡村地区开始出现重建“泰诺原住民身份”的尝试。20世纪60年代，这一趋势在美国本土的波多黎各社群中进一步加强。根据2010年美国人口普查，波多黎各共有1098人自认“波多黎各印第安人”，1410人自认“西班牙裔美洲原住民”，9399人自认“泰诺人”。总体而言，共有35856名波多黎各人将自己视为美洲原住民。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_8" Language="zh_Hans_CN">
+		            <Text>泰诺社会分为两个阶层：纳博里亚斯（平民）与尼泰诺斯（贵族）。他们由男性酋长“卡西克”统治，并由被称作“博伊克”的祭司兼治疗者辅佐。卡西克拥有佩戴黄金吊坠“瓜宁”的特权，可居住于方形的 bohío 房屋，而普通村民则住在圆形房屋中；他们还可坐在木制凳子上，以高于宾客的位置接待来访者。博伊克因其治愈能力与能够与神灵沟通而备受尊崇。泰诺人会向他们寻求建议，并由其批准重要事务的开展。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_9" Language="zh_Hans_CN">
+		            <Text>泰诺人实行母系亲属、继承与血统制度。若没有男性继承人，遗产与地位将传给逝者姐妹的长子。泰诺人实行一种“舅居制”婚后居住模式，即新婚夫妇会居住于妻子舅舅的家庭中。在这种制度下，舅舅在孩子成长中的地位往往比生父更加重要，并负责将男孩引入成年男性社群。部分泰诺人实行一夫多妻制，男性乃至部分女性都可能拥有两至三位配偶，而某些卡西克甚至拥有多达30位妻子。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_10" Language="zh_Hans_CN">
+		            <Text>泰诺妇女擅长农业生产，而整个社会也依赖农业维持生计；与此同时，男性则负责捕鱼与狩猎。他们会用棉花与棕榈纤维制作渔网与绳索。泰诺人的独木舟“卡诺阿”大小不一，可容纳2至150人不等，中型独木舟通常能搭载15至20人。他们使用弓箭狩猎，并发展出了在箭头涂抹毒药的技术。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_11" Language="zh_Hans_CN">
+		            <Text>泰诺妇女常见的发型是额前留有刘海，而后方则保留较长头发。她们有时会佩戴黄金饰品、彩绘身体或佩戴贝壳装饰。泰诺男性与未婚女性通常赤裸身体，而已婚妇女则会穿着一种称为“纳瓜”的小型棉布围裙。泰诺人居住于名为“尤卡耶克”的聚落中，其规模因地区而异；波多黎各与伊斯帕尼奥拉岛的聚落规模最大，而巴哈马则较小。典型村落中央会设有一处公共广场，用于举行球赛、庆典、宗教仪式与公共典礼等活动。这些广场形状各异，既有椭圆形，也有狭长矩形。用于纪念祖先功绩的仪式“阿雷托”通常也会在此举行。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_12" Language="zh_Hans_CN">
+		            <Text>普通民众通常居住在大型圆形建筑“bohío”中，这些房屋由木柱、编织茅草与棕榈叶建成。它们环绕中央广场而建，每座可容纳10至15个家庭。卡西克及其家族则居住于类似结构的矩形建筑“caney”中，并附带木制门廊。泰诺人的家具有棉制吊床（hamaca）、用于睡眠与休息的棕榈席垫、木制编织座椅（dujo 或 duho），以及儿童使用的平台与摇篮。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_13" Language="zh_Hans_CN">
+		            <Text>泰诺人会进行一种名为“巴泰伊”（batey）的仪式性球赛。对抗双方通常各由10至30名选手组成，并使用实心橡胶球进行比赛。参赛者通常为男性，但女性有时也会参与。经典泰诺人会在村庄中央广场，或专门修建的矩形球场“巴泰伊”中举行比赛。历史学家认为，巴泰伊比赛具有调解不同部族或社区冲突的作用。一些规模最宏大的球场往往位于酋邦边境地区，而各地卡西克也经常会为比赛结果下注。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CVS_TAINO_CHAPTER_HISTORY_PARA_14" Language="zh_Hans_CN">
+		            <Text>泰诺人使用阿拉瓦克语族语言，并发展出一种以岩画形式存在的早期原始文字系统。许多源自泰诺语的词汇后来被吸收进西班牙语与英语之中，例如 barbacoa（烧烤）、hamaca（吊床）、kanoa（独木舟）、tabaco（烟草）、yuca（木薯）、batata（甘薯）以及 juracán（飓风）。在战争中，泰诺男性会制作一种名为“马卡纳”的木制棍棒武器。这种武器约有一英寸厚，其形制与中美洲部分文明所使用的木制战棍相似。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>“巴泰伊”（Batey）是加勒比地区泰诺人对一种特殊公共广场的称呼，他们通常围绕这种广场建立聚落。巴泰伊一般呈矩形，并由刻有象征图案与岩画符号（petroglyphs）的石块环绕。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>巴泰伊既是举行仪式、球赛等公共活动的场所，也是泰诺社会的重要文化中心。根据部分历史记载，巴泰伊仪式（亦称 batu）与其说是一种单纯的竞技游戏，不如说更接近一种具有裁决性质的仪式性对决。由于现存关于该运动与场地的记述大多来自欧洲探险者，尤其是西班牙人的记录，因此巴泰伊真正的历史、功能与文化意义至今仍存在争议。据说，邻近部族之间常通过巴泰伊比赛解决争端，以避免战争。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>关于加勒比巴泰伊球赛究竟是在美洲不同地区独立发展形成，还是由某一文化中心传播扩散而来，学界至今尚无定论。考古学家发现，萨拉多伊德文化时期聚落中央的大型墓地区域，可能曾充当类似于南美平原部落公共广场的功能。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+		            <Text>后来逐渐形成的球赛仪式与宗教意义，显示其与中美洲球赛文化存在一定联系。有学者认为，加勒比地区的巴泰伊球赛可能是玛雅“Pok-ta-Pok”球赛的一种简化版本，并经过泰诺文化与宗教体系的本土化改造。也有人推测，这种球赛及部分玛雅文化元素并非直接由尤卡坦传播至加勒比，而是经由南美洲间接传入，因为南美的奥托马克人同样进行过类似运动。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+		            <Text>关于加勒比群岛球赛最主要的历史资料，来自贡萨洛·费尔南德斯·德·奥维耶多-巴尔德斯与巴托洛梅·德·拉斯·卡萨斯等人的记载。原住民将球场与比赛本身都称为“巴泰伊”。奥维耶多对比赛用球的描述表明，这些球可能由橡胶或具有类似弹性的树脂制成；几乎所有文献都特别提到这些球惊人的弹性。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+		            <Text>比赛通常由两支队伍进行，每队约有10至30名选手。参赛者一般为男性，但女性有时也会参与。奥维耶多曾记载，某些比赛甚至会由男女混合组队进行，或让男性与女性对抗，亦或已婚妇女与未婚少女彼此竞技。已婚妇女会以披巾裹身，而男性与未婚女性则通常赤身参赛。考古学家还发现，波多黎各部分球场遗址附近出土了石制颈环与肘饰，它们与球场之间似乎存在某种关联。虽然历史文献并未明确说明这些饰物的具体用途，但它们与中美洲球员佩戴的石制仪式腰饰之间，存在明显相似之处。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_7" Language="zh_Hans_CN">
+		            <Text>当球停在地面，或被击出场地边界（越过石制标记）时，即判定为犯规。球员只能使用肩膀、手肘、头部、臀部、臀肌或膝盖击球，绝不能用手。拉斯·卡萨斯曾记载，女性参赛时不会使用臀部或肩膀，而主要以膝盖击球。若一方无法成功回击一次合法来球，对方便可得分，其计分方式与现代排球颇为相似。比赛会持续至某支队伍达到预定分数。球员与卡西克们经常会对比赛结果下注，而这些赌注通常都会在赛后兑现。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_CVS_TAINO_UI_CHAPTER_HISTORY_PARA_8" Language="zh_Hans_CN">
+		            <Text>考古学家在河岸岩石、洞穴与岩棚墙面，以及用于划定球场边界的竖立石板上，都发现了大量岩画符号。遗憾的是，其中许多文物后来遭到收藏家或盗墓者掠夺。现存岩画大致可分为两类：几何图案，以及描绘人形或动物形象的图像。考古学家欧文·劳斯曾将这些岩画描述为“具有人体与头部特征的人形图像、面孔，以及多种几何纹样，其中不少似乎象征太阳与月亮”。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_CVS_ANACAONA_UI_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>居住于波多黎各、伊斯帕尼奥拉岛与牙买加等较发达岛屿上的泰诺群体，社会经济更加依赖农业生产。为了种植木薯等重要块根作物，他们会将泥土堆成称为“科努科”的高垄土丘。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_CVS_ANACAONA_UI_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>这种耕作方式能够改善排水与土壤肥力，同时减缓侵蚀，使作物能够更长时间储存在土地中。至于玉米等较次要作物，则通常种植于通过刀耕火种开辟出的空地之中。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_CVS_ANACAONA_UI_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>典型的科努科土丘通常高约三英尺、周长约九英尺，并整齐排列成行。最主要的块根作物是木薯，一种因其富含淀粉的可食块根而被广泛种植的灌木植物。泰诺人会使用一种名为“coa”的全木制锄具进行种植。妇女们则负责处理有毒品种的木薯：她们先将其压榨以去除有毒汁液，再将根部磨成粉，用于烘烤面包。除木薯外，甘薯（番薯）也是另一种重要的块根作物。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>泰诺人通过一种名为“阿雷托”（Areyto）的宗教仪式来庆祝生命与族群精神。音乐在博里肯——即泰诺人对波多黎各的称呼，在其语言中意为“神之土地”——的历史与文化中始终占据核心地位。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>历经数千年的演变，阿雷托逐渐发展出多种音乐与舞蹈形式。即便岛屿曾遭遇灾难与苦难，这门被视作“艺术与科学结合”的音乐传统，依然能够将悲伤化作欢乐，并提醒波多黎各人民：他们总能通过歌唱与舞蹈找到面对困境的方法。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>从波多黎各国歌《La Borinqueña》开始，泰诺人便为后世留下了丰富的文化与传统遗产。阿雷托仪式在泰诺社会的宗教、政治与公共生活中都占据重要地位，其核心目的在于纪念祖先，并向灵界寻求精神指引。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+		            <Text>整个社群都会通过舞蹈与音乐参与阿雷托庆典，而庆祝活动往往持续数日。仪式通常在村庄中央名为“巴泰伊”的广场举行。这片也被称作“舞蹈广场”的大型矩形区域，周围竖立着石板，并装饰有 zemí 雕像，用以供奉约卡胡与阿塔贝两位神灵的灵魂。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+		            <Text>泰诺人相信，“泽米”（zemí）拥有影响自然环境的神秘力量，包括天气、健康、死亡与生育等领域。泽米雕像通常由石材或木材雕刻而成，形态与大小各异，并常以黄金与半宝石加以装饰。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+		            <Text>阿雷托通常由部族首领“卡西克”主持，并由拥有超自然力量的祭司兼萨满“博伊克”协助完成。在仪式开始前，博伊克会以泽米图案彩绘或纹饰自己的身体。除药草、圣歌、烟草与沙锤等制造神秘氛围的工具外，他们也相信“魔法”本身是最强大的治疗力量。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_7" Language="zh_Hans_CN">
+		            <Text>博伊克与卡西克都会吸食一种名为“科霍巴”（cohoba）的致幻植物种子。这种仪式性药物的目的，是让他们进入能够与灵界沟通的精神状态。有时，他们还会将科霍巴与烟草及研磨后的贝壳混合，以增强其效果。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_8" Language="zh_Hans_CN">
+		            <Text>在阿雷托仪式开始前，参与者通常会通过斋戒，或以木棒刺激喉咙催吐的方式进行净化。博伊克与卡西克随后会借助骨制或木制吸管，通过鼻腔吸入科霍巴，以进入幻觉状态，并借此与诸神沟通，希望获得启示与答案。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_9" Language="zh_Hans_CN">
+		            <Text>为了准备这些仪式，泰诺人会以植物染料彩绘身体，并佩戴鹦鹉羽毛与贝壳饰品。卡西克与博伊克则会穿着饰有羽毛的披风。阿雷托通常以一场游行开始：泰诺人携带木薯面包篮缓缓前进，并吟唱献给泽米神灵的歌谣。他们同样会进行净化仪式，以木棒刺激咽喉催吐。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_10" Language="zh_Hans_CN">
+		            <Text>妇女们会将木薯面包献给博伊克，再由后者供奉给泽米神灵。随后便开始舞蹈、歌唱与祈祷，以赞颂神明并祈求健康与繁荣。泰诺人会使用一种名为“阿坦博尔”（atambor）的木制鼓乐器进行演奏，这种鼓由整棵树木挖制而成，并搭配沙锤、圭罗刮器、海螺号角与骨笛共同演奏。当普通民众未参与表演时，他们会坐在石头上，而卡西克与博伊克则坐在自己的仪式座椅上。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_11" Language="zh_Hans_CN">
+		            <Text>举行阿雷托仪式的原因多种多样，其中之一便是迎接重要宾客。曾于西班牙殖民时期生活在波多黎各的西班牙神父巴托洛梅·德·拉斯·卡萨斯，将阿雷托描述为一种“美丽而神秘的仪式”：泰诺人通过舞蹈与歌唱，向孩子们讲述祖先的历史与苦难，并借此表达自身民族的精神与传统。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_12" Language="zh_Hans_CN">
+		            <Text>卡瓜纳仪式广场被认为是波多黎各规模最大的泰诺聚落遗址之一，也是泰诺人举行阿雷托仪式的重要地点。该遗址位于今波多黎各乌图阿多地区，是加勒比地区规模最大、历史最悠久的仪式广场之一，因此成为研究泰诺文化演变的重要考古中心。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_PROJECTS_PAGE_PROJECT_CVS_TAINO_UP_CHAPTER_HISTORY_PARA_13" Language="zh_Hans_CN">
+		            <Text>历史学家认为，阿雷托仪式是一种摆脱尘世、通往更高精神境界的方式。尽管只有卡西克与博伊克能够真正与更高层次的灵界沟通，但所有参与者都能通过阿雷托仪式达到一种净化心灵的状态，并从中获得恩典、智慧与喜悦。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_UNITS_PAGE_UNIT_CVS_TAINO_UU_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>“马卡纳”一词源自泰诺语，泛指中南美洲多种原住民文化所使用的木制武器。该词最早指一种剑形木制武器，虽然材质为木头，但边缘足够锋利，具有相当杀伤力。有时这一名称也被用于指代阿兹特克人的类似武器——一种嵌有黑曜石碎片形成刃部的木剑；不过，也有学者将后者专门称为其纳瓦特尔语名称“macuahuitl”。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_CIVILIZATION_CVS_ROMANIA_DESCRIPTION_JFD_CIVILIZATION" Language="zh_Hans_CN">
+		            <Text>泰诺文明</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_EMPIRE_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_EMPIRE_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_CHIEFDOM_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_CHIEFDOM_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_HORDE_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>特拉科奇卡尔特尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_HORDE_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>特拉科奇卡尔特尔</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_POLIS_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_POLIS_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_AUTOCRACY_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_AUTOCRACY_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_OLIGARCHY_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_OLIGARCHY_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_CLASSICAL_DEMOCRACY_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_CLASSICAL_DEMOCRACY_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_REPUBLIC_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_REPUBLIC_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_MONARCHY_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>韦特拉托阿尼</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_MONARCHY_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>韦特拉托阿尼</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_LIBERAL_DEMOCRACY_LEADER_TITLE_CVS_ROMANIA" Language="zh_Hans_CN">
+		            <Text>卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_GOVERNMENT_JFD_LIBERAL_DEMOCRACY_LEADER_TITLE_CVS_ROMANIA_FEMININE" Language="zh_Hans_CN">
+		            <Text>女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_LOADING_INFO_LEADER_CVS_ANACAONA" Language="zh_Hans_CN">
+		            <Text>最睿智的统治者都明白，战争不过是外交失败后的结果。高贵的泰诺女卡西克阿娜卡奥娜啊，唯有对土地的理解，才能让你的人民从大地母亲那里获得丰饶的馈赠；然而，与弱小邦国建立友谊所带来的福祉，则更加珍贵。用阿雷托仪式的热情好客吸引他们，再以仁慈维系这份情谊。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_AGENDA_CVS_ANACAONA_NAME" Language="zh_Hans_CN">
+		            <Text>达蒂奥</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_AGENDA_CVS_ANACAONA_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>努力维持和平，并尊重同样珍视和平的文明。极度厌恶攻击城邦的文明。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_KUDO_LEADER_CVS_ANACAONA_REASON_ANY" Language="zh_Hans_CN">
+		            <Text>（你维持着和平。）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MODIFIER_CVS_ANACAONA_HAPPY" Language="zh_Hans_CN">
+		            <Text>阿娜卡奥娜很高兴看到你维持和平。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_LEADER_CVS_ANACAONA_REASON_ANY" Language="zh_Hans_CN">
+		            <Text>（你曾在她的家乡大陆发动战争，或攻击过城邦。）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MODIFIER_CVS_ANACAONA_UNHAPPY" Language="zh_Hans_CN">
+		            <Text>阿娜卡奥娜对你侵略城邦的行为感到愤怒。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_CVS_ANACAONA_TITLE" Language="zh_Hans_CN">
+		            <Text>阿娜卡奥娜</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_CVS_ANACAONA_SUBTITLE" Language="zh_Hans_CN">
+		            <Text>泰诺人的女卡西克</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+		            <Text>阿娜卡奥娜在各种胜利路线中都具备灵活性，而与城邦建立外交关系则是她成功的关键。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+		            <Text>泰诺人在游戏初期应充分利用机动迅速的“马卡纳战士”，尽可能探索并接触更多城邦。通过“巴泰伊”及其独特项目“阿雷托仪式”，他们能够获得大量 [ICON_Envoy] 使者，以尽可能成为更多城邦的宗主国，从而获取双倍类型加成。在阿娜卡奥娜的领导下，泰诺人还能借助特色改良设施“科努科”翻倍利用地块资源，使城市成长速度更快。再加上他们能够以减少25% [ICON_Faith] 信仰值的成本招募 [ICON_GreatPerson] 伟人，阿娜卡奥娜的多面性足以适应任何胜利路线。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>阿娜卡奥娜是一位出身于酋长家族的泰诺女卡西克（女性首领），同时也是雅拉瓜酋长博埃奇奥的妹妹。她的丈夫是邻近马瓜纳地区的酋长考纳博。1492年西班牙人抵达基斯克亚岛（今海地与多米尼加共和国）时，她的兄长与丈夫均位列统治该岛的五大卡西克之一。阿娜卡奥娜以创作叙事诗歌与民谣“阿雷托”而闻名。如今，她已成为海地与多米尼加共和国共同历史中的传奇人物；在海地，许多人更将她视为早期民族历史的重要象征与国家精神的奠基者之一。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>阿娜卡奥娜出生于马瓜纳（靠近今日的莱奥甘），其兄长于1474年成为当地首领。1496年末哥伦布到访时，阿娜卡奥娜与博埃奇奥以平等谈判者的身份出面接待。根据巴托洛梅·德·拉斯·卡萨斯在《印度史》中的记载，哥伦布成功与他们达成协议：当地原住民需向西班牙人缴纳食物与棉花贡赋。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>这次访问最初是在友好氛围中进行的。数月后，哥伦布又率领一艘轻型帆船前来收取部分贡品。阿娜卡奥娜与博埃奇奥曾作为客人短暂登上停泊于贡纳夫湾（今莱奥甘附近）的西班牙船只。起初，原住民与征服者之间关系尚算和睦，但泰诺人最终意识到，他们的土地正在被掠夺，而自己的人民则逐渐沦为奴隶。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+		            <Text>阿娜卡奥娜之所以拥有崇高地位，很可能与泰诺社会中的母系继承传统有关。泰诺卡西克通常会将权力与财产传给姐妹的长子；若姐妹没有子嗣，则会从兄弟的子女中挑选继承人；若仍无合适人选，才会考虑自己的后代。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+		            <Text>在兄长去世后，阿娜卡奥娜继承成为雅拉瓜的统治者。她的丈夫考纳博因涉嫌策划袭击拉纳维达德（位于伊斯帕尼奥拉岛西北部的西班牙殖民据点），被阿隆索·德·奥赫达俘虏并押往西班牙，最终在途中因船难身亡。许多泰诺酋长也同样死于远离故土的西班牙船只之上。面对征服者的残酷压迫，泰诺人发动起义，并与西班牙人进行了长期战争。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+		            <Text>1503年，在一次由约80位卡西克参加的集会上，西班牙总督尼古拉斯·德·奥万多下令纵火焚烧会堂，企图将与会者活活烧死。女卡西克阿娜卡奥娜与其他泰诺贵族随后被逮捕，并被统一指控策划反抗西班牙占领，最终遭到处决。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_7" Language="zh_Hans_CN">
+		            <Text>在行刑前，西班牙人曾提出赦免阿娜卡奥娜，条件是她成为一名西班牙人的情妇——这种做法在当时并不罕见。然而，出于对泰诺同胞的忠诚，这位加勒比原住民女卡西克宁愿选择赴死，也不愿向西班牙征服者屈服。她的拒绝进一步巩固了自己的传奇地位。直到公开被处死前，阿娜卡奥娜始终保持着反抗与独立的姿态。由于她拒绝接受西班牙侵略者的羞辱性要求，而其他人则遭到枪决，她最终被施以绞刑。去世时，她年仅29岁。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>向你致意，远方的旅人。我是泰诺人的女卡西克——阿娜卡奥娜。你来自何方？</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>按照泰诺人的传统，我们会为来访者举行盛大的宴席与阿雷托仪式。我愿邀请你与我们共进晚餐。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>那将是我的荣幸。谢谢你。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>不如让我们彼此分享关于首都的信息，并一同享受彼此的款待。你意下如何？</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_GREETING_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>你好，朋友。我能为你做些什么？</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>我很乐意接待你的使团。我会确保他们在这里度过一段温暖而难忘的时光。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>抱歉，现在还不行。让我们先更加了解彼此吧。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>我向你送去了木薯饼与烟草作为礼物。希望你也会以同样的尊重对待我的使者。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>当然可以，欢迎你随时来拜访我们。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>为了我人民的安全，我必须拒绝。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>如果我们彼此筑起边界，又该如何相互学习呢？让我们开放边境吧。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>当然。我的朋友，也将是我人民的朋友。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>或许现在还太早，不适合正式宣告友谊。让时间来证明一切吧。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>我很欣赏你治理人民的方式。请允许我向你伸出友谊之手。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>谢谢你，朋友。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>好吧。我不会因此怨恨你。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>你已成为这个世界上我最信任的人之一。你愿意与我们的国家结成同盟吗？</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_KUDO_EXIT_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>你应当为自己的成就感到自豪。我看见了你与你人民伟大的未来。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_EXIT_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>我们还要忍受你鲁莽的行为多久？请重新思考你正在走的道路。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>我们是一个崇尚热情与善意的民族，但绝不会容忍毫无意义的威胁。请将你的军队撤离我的边境。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>我认为我们能够就此达成协议。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>真遗憾。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>我不明白你为何如此，但我知道，我不必永远忍受这一切。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>若你能哪怕片刻停下自己的疯狂，也许你会更加珍惜这个世界。（谴责你）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>事情走到这一步，实在令人遗憾。但请记住，我绝不会不战而降。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>你该想想，究竟做了多么卑劣的事，才会让泰诺人民主动要求战争。这是罕见的时刻，但也是必要的。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>是的，我认为这符合我们双方的利益。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>不。这个世界已无法继续容忍你的行为，你必须被阻止。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>难道你看不见吗？生命中还有比痛苦与折磨更重要的事。为了我们的人民，停战吧。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>唉，诸神终究没有回应我的祈求。你或许能像飓风般夺走无数生命，但请记住，有时哪怕是一只蝴蝶，也能改变风的方向。你终将收获自己亲手播下的一切。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_CVS_ANACAONA_ANY" Language="zh_Hans_CN">
+		            <Text>唉，诸神终究没有回应我的祈求。你或许能像飓风般夺走无数生命，但请记住，有时哪怕是一只蝴蝶，也能改变风的方向。你终将收获自己亲手播下的一切。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_CVS_ANACAONA_QUOTE" Language="zh_Hans_CN">
+		            <Text>不要追逐吸引双眼之物，而应追寻真正打动内心之物。</Text>
+		        </Replace>
+
 	</LocalizedText>
 </GameData>
