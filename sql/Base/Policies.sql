@@ -584,3 +584,109 @@ INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
 ('REQ_CCB_UNIT_IS_GREAT_ADMIRAL', 'UnitType', 'UNIT_GREAT_ADMIRAL'), 
 ('REQ_CCB_UNIT_IS_GREAT_GENERAL', 'UnitType', 'UNIT_GREAT_GENERAL'), 
 ('REQ_CCB_UNIT_IS_COMANDANTE_GENERAL', 'UnitType', 'UNIT_COMANDANTE_GENERAL');
+
+-- ==================================================================================
+-- 2026/08/19 Adjacency cards rework (absorbed from BBG 18/12/25)
+-- 自然哲学/工匠/城市宪章/海军基础设施: +100% 邻接 → +50% 邻接 + 固定基础产出
+-- 新增 实证研究(经验方法)/能工巧匠(大师工匠): +100% 邻接替代卡, 土木工程解锁
+-- ==================================================================================
+
+-- Natural Philosophy : Now give +50% (from +100%) Campus adjacency and +1 base. Obsolete at Empirical Method.
+UPDATE ModifierArguments SET Value=50 WHERE ModifierId='NATURALPHILOSOPHY_DISTRICTSCIENCE' AND Name='Amount';
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_NATURAL_PHILOSOPHY_FLAT_SCIENCE', 'MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE', 'BBG_CITY_HAS_DISTRICT_CAMPUS');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_NATURAL_PHILOSOPHY_FLAT_SCIENCE', 'Amount', 1),
+    ('BBG_NATURAL_PHILOSOPHY_FLAT_SCIENCE', 'YieldType', 'YIELD_SCIENCE');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('POLICY_NATURAL_PHILOSOPHY', 'BBG_NATURAL_PHILOSOPHY_FLAT_SCIENCE');
+DELETE FROM ObsoletePolicies WHERE PolicyType='POLICY_NATURAL_PHILOSOPHY';
+INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
+    ('POLICY_NATURAL_PHILOSOPHY', 'POLICY_EMPIRICAL_METHOD');
+-- [NEW] Empirical Method (实证研究) : Yellow card, +100% Campus adjacency. Unlocked at Civil Engineering.
+INSERT INTO Types (Type, Kind) VALUES
+    ('POLICY_EMPIRICAL_METHOD', 'KIND_POLICY');
+INSERT INTO Policies (PolicyType, Name, Description, PrereqCivic, GovernmentSlotType) VALUES
+    ('POLICY_EMPIRICAL_METHOD', 'LOC_POLICY_EMPIRICAL_METHOD_NAME', 'LOC_POLICY_EMPIRICAL_METHOD_DESCRIPTION', 'CIVIC_CIVIL_ENGINEERING', 'SLOT_ECONOMIC');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('POLICY_EMPIRICAL_METHOD', 'BBG_EMPIRICAL_METHOD_SCIENCE');
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_EMPIRICAL_METHOD_SCIENCE', 'MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_MODIFIER', 'DISTRICT_IS_CAMPUS');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_EMPIRICAL_METHOD_SCIENCE', 'Amount', 100),
+    ('BBG_EMPIRICAL_METHOD_SCIENCE', 'YieldType', 'YIELD_SCIENCE');
+INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
+    ('POLICY_EMPIRICAL_METHOD', 'POLICY_FIVE_YEAR_PLAN');
+
+-- Craftsmen (工匠) : Now give +50% (from +100%) IZ adjacency and +2 base. Obsolete at Master Artisans.
+UPDATE ModifierArguments SET Value=50 WHERE ModifierId='CRAFTSMEN_DISTRICTPRODUCTION' AND Name='Amount';
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_CRAFTSMEN_FLAT_PROD', 'MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE', 'BBG_CITY_HAS_DISTRICT_INDUSTRIAL_ZONE');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_CRAFTSMEN_FLAT_PROD', 'Amount', 2),
+    ('BBG_CRAFTSMEN_FLAT_PROD', 'YieldType', 'YIELD_PRODUCTION');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('POLICY_CRAFTSMEN', 'BBG_CRAFTSMEN_FLAT_PROD');
+DELETE FROM ObsoletePolicies WHERE PolicyType='POLICY_CRAFTSMEN';
+INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
+    ('POLICY_CRAFTSMEN', 'POLICY_MASTER_ARTISANS');
+-- [NEW] Master Artisans (能工巧匠) : Red card, +100% IZ adjacency. Unlocked at Civil Engineering (per BBG code).
+INSERT INTO Types (Type, Kind) VALUES
+    ('POLICY_MASTER_ARTISANS', 'KIND_POLICY');
+INSERT INTO Policies (PolicyType, Name, Description, PrereqCivic, GovernmentSlotType) VALUES
+    ('POLICY_MASTER_ARTISANS', 'LOC_POLICY_MASTER_ARTISANS_NAME', 'LOC_POLICY_MASTER_ARTISANS_DESCRIPTION', 'CIVIC_CIVIL_ENGINEERING', 'SLOT_MILITARY');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('POLICY_MASTER_ARTISANS', 'BBG_MASTER_ARTISANS_PROD');
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_MASTER_ARTISANS_PROD', 'MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_MODIFIER', 'DISTRICT_IS_INDUSTRIAL_ZONE');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_MASTER_ARTISANS_PROD', 'Amount', 100),
+    ('BBG_MASTER_ARTISANS_PROD', 'YieldType', 'YIELD_PRODUCTION');
+INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
+    ('POLICY_MASTER_ARTISANS', 'POLICY_FIVE_YEAR_PLAN');
+
+-- Town Charters (城市宪章) : Now give +50% (from +100%) Commercial Hub adjacency and +2 base.
+UPDATE ModifierArguments SET Value=50 WHERE ModifierId='TOWNCHARTERS_DISTRICTGOLD' AND Name='Amount';
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_TOWNCHARTERS_FLAT_GOLD', 'MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE', 'BBG_CITY_HAS_DISTRICT_COMMERCIAL_HUB');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_TOWNCHARTERS_FLAT_GOLD', 'Amount', 2),
+    ('BBG_TOWNCHARTERS_FLAT_GOLD', 'YieldType', 'YIELD_GOLD');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('POLICY_TOWN_CHARTERS', 'BBG_TOWNCHARTERS_FLAT_GOLD');
+-- Naval Infrastructure (海军基础设施) : Now give +50% (from +100%) Harbor adjacency and +2 base.
+UPDATE ModifierArguments SET Value=50 WHERE ModifierId='NAVALINFRASTRUCTURE_HARBORGOLD' AND Name='Amount';
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_NAVAL_INFRASTRUCTURE_FLAT_GOLD', 'MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE', 'BBG_CITY_HAS_DISTRICT_HARBOR');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_NAVAL_INFRASTRUCTURE_FLAT_GOLD', 'Amount', 2),
+    ('BBG_NAVAL_INFRASTRUCTURE_FLAT_GOLD', 'YieldType', 'YIELD_GOLD');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('POLICY_NAVAL_INFRASTRUCTURE', 'BBG_NAVAL_INFRASTRUCTURE_FLAT_GOLD');
+-- Economic Union (经济联盟) : Now unlocked at Civil Engineering (from Ideology).
+UPDATE Policies SET PrereqCivic='CIVIC_CIVIL_ENGINEERING' WHERE PolicyType='POLICY_ECONOMIC_UNION';
+
+-- ==============================================================
+-- ***                   NAVAL TRADITION                       ***
+-- ==============================================================
+
+-- 2026/08/19 : naval units +1 sea movement as reward for unlocking Naval Tradition (reassigned from BBG Merchant Republic)
+INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
+    ('BBG_NAVAL_TRADITION_SEA_MOVEMENT', 'MODIFIER_PLAYER_UNITS_GRANT_ABILITY'),
+    ('BBG_NAVAL_TRADITION_MOVEMENT_BUFF', 'MODIFIER_PLAYER_UNIT_ADJUST_SEA_MOVEMENT');
+INSERT INTO UnitAbilities (UnitAbilityType, Name, Description, Inactive) VALUES
+    ('BBG_ABILITY_NAVAL_TRADITION_MOVEMENT', 'LOC_BBG_ABILITY_NAVAL_TRADITION_MOVEMENT_NAME', 'LOC_BBG_ABILITY_NAVAL_TRADITION_MOVEMENT_DESC', 1);
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_NAVAL_TRADITION_SEA_MOVEMENT', 'AbilityType', 'BBG_ABILITY_NAVAL_TRADITION_MOVEMENT'),
+    ('BBG_NAVAL_TRADITION_MOVEMENT_BUFF', 'Amount', 1);
+INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId) VALUES
+    ('BBG_ABILITY_NAVAL_TRADITION_MOVEMENT', 'BBG_NAVAL_TRADITION_MOVEMENT_BUFF');
+INSERT INTO Types (Type, Kind) VALUES
+    ('BBG_ABILITY_NAVAL_TRADITION_MOVEMENT', 'KIND_ABILITY');
+INSERT INTO TypeTags (Type, Tag) VALUES
+    ('BBG_ABILITY_NAVAL_TRADITION_MOVEMENT', 'CLASS_NAVAL_MELEE'),
+    ('BBG_ABILITY_NAVAL_TRADITION_MOVEMENT', 'CLASS_NAVAL_RANGED'),
+    ('BBG_ABILITY_NAVAL_TRADITION_MOVEMENT', 'CLASS_NAVAL_RAIDER'),
+    ('BBG_ABILITY_NAVAL_TRADITION_MOVEMENT', 'CLASS_NAVAL_CARRIER');
+INSERT INTO CivicModifiers (CivicType, ModifierId) VALUES
+    ('CIVIC_NAVAL_TRADITION', 'BBG_NAVAL_TRADITION_SEA_MOVEMENT');

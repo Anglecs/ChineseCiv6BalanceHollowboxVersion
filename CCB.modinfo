@@ -1312,6 +1312,14 @@
 			</Properties>
 			<File>MABC/NEW_ADJACENCY_BONUS_BY_RUIVO_CORE_INSERT.sql</File>
 		</UpdateDatabase>
+		<!-- XP1 and XP2 LoadLast (oligarchy +4 combat, must load after Expanded too) -->
+		<UpdateDatabase id="BBG_LoadLast">
+			<Properties>
+				<LoadOrder>200000000</LoadOrder>
+			</Properties>
+			<Criteria>XP1_AND_XP2</Criteria>
+			<File>sql/Base/LoadLast.sql</File>
+		</UpdateDatabase>
 		<ImportFiles id="MODULES">
 			<File>MABC/RUIVO_STAT_MODULE_GP.lua</File>
 		</ImportFiles>
@@ -1393,6 +1401,7 @@
 		<File>sql/Base/Sumer.sql</File>
 		<File>sql/Base/Units.sql</File>
 		<File>sql/Base/Wonders.sql</File>
+		<File>sql/Base/LoadLast.sql</File>
 		<!-- City States-->
 		<File>sql/CityStates/Chinguetti.sql</File>
 		<File>sql/CityStates/CityStates.sql</File>

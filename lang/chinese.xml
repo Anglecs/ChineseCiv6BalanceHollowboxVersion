@@ -3303,7 +3303,7 @@
 			<Text>+15% [ICON_GreatPerson] 伟人点数。</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVT_INHERENT_BONUS_CLASSREP_XP1" Language="zh_Hans_CN">
-			<Text>拥有 [ICON_DISTRICT] 区域的所有城市+1 [ICON_Housing] 住房、+1 [ICON_Amenities] 宜居度。</Text>
+			<Text>拥有 [ICON_DISTRICT] 区域的所有城市+1 [ICON_Housing] 住房、+1 [ICON_Amenities] 宜居度；平民和支援单位在己方领土内开始回合时+1 [ICON_MOVEMENT] 移动力。</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVT_INHERENT_BONUS_DIGITAL_DEMOCRACY" Language="zh_Hans_CN">
 			<Text>所有城市+2 [ICON_Amenities] 宜居度，每个 [ICON_DISTRICT] 专业化区域+2 [ICON_Culture] 文化值。</Text>
@@ -10133,5 +10133,76 @@
 		            <Text>不要追逐吸引双眼之物，而应追寻真正打动内心之物。</Text>
 		        </Replace>
 
-	</LocalizedText>
+	<!-- ===== 社区(Neighborhood)重做：每城1个、+2食物、为全区域+1相邻 ===== -->
+	<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_DESCRIPTION" Language="zh_Hans_CN">
+		<Text>+2 [ICON_FOOD] 食物，为相邻区域提供标准相邻加成。[NEWLINE]根据单元格的魅力提供 [ICON_HOUSING] 住房：[NEWLINE]惊艳的：+6 [ICON_HOUSING] 住房。[NEWLINE]迷人的：+5 [ICON_HOUSING] 住房。[NEWLINE]普通的：+4 [ICON_HOUSING] 住房。[NEWLINE]无吸引力的：+3 [ICON_HOUSING] 住房。[NEWLINE]令人厌恶的：+2 [ICON_HOUSING] 住房。</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_FOOD" Language="zh_Hans_CN">
+		<Text>相邻社区：+{1_num} [ICON_FOOD] 食物。</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_PRODUCTION" Language="zh_Hans_CN">
+		<Text>相邻社区：+{1_num} [ICON_PRODUCTION] 生产力。</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_GOLD" Language="zh_Hans_CN">
+		<Text>相邻社区：+{1_num} [ICON_GOLD] 金币。</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_SCIENCE" Language="zh_Hans_CN">
+		<Text>相邻社区：+{1_num} [ICON_SCIENCE] 科技值。</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_CULTURE" Language="zh_Hans_CN">
+		<Text>相邻社区：+{1_num} [ICON_CULTURE] 文化值。</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_FAITH" Language="zh_Hans_CN">
+		<Text>相邻社区：+{1_num} [ICON_FAITH] 信仰值。</Text>
+	</Replace>
+
+<!-- ===== P2-1 相邻卡重做：新卡 实证研究/能工巧匠 ===== -->
+	<Replace Tag="LOC_POLICY_EMPIRICAL_METHOD_NAME" Language="zh_Hans_CN">
+		<Text>实证研究</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_EMPIRICAL_METHOD_DESCRIPTION" Language="zh_Hans_CN">
+		<Text>+100%学院相邻加成。</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_MASTER_ARTISANS_NAME" Language="zh_Hans_CN">
+		<Text>能工巧匠</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_MASTER_ARTISANS_DESCRIPTION" Language="zh_Hans_CN">
+		<Text>+100%工业区相邻加成。</Text>
+	</Replace>
+
+<!-- ===== 寡头重做：+4战力/政治哲学前-4修正、每级晋升+1战力 ===== -->
+	<Replace Tag="LOC_BBG_OLIGARCHY_UNIT_BASE_STRENGTH_REDUCER_ABILITY_NAME" Language="zh_Hans_CN">
+		<Text>缺乏政治哲学</Text>
+	</Replace>
+	<Replace Tag="LOC_BBG_OLIGARCHY_UNIT_BASE_STRENGTH_REDUCER_ABILITY_DESC" Language="zh_Hans_CN">
+		<Text>解锁政治哲学前，-4 [ICON_Strength] 战斗力。</Text>
+	</Replace>
+	<Replace Tag="LOC_BBG_OLIGARCHY_BONUS_COMBAT_MODIFIER_PREVIEW" Language="zh_Hans_CN">
+		<Text>+{1_num} [ICON_STRENGTH] 战斗力（寡头政体）</Text>
+	</Replace>
+
+<!-- ===== 寡头政体：固有加成/传承效果描述（与代码一致：+40%经验、每级晋升+1战力） ===== -->
+	<Replace Tag="LOC_GOVT_INHERENT_BONUS_OLIGARCHY_XP1" Language="zh_Hans_CN">
+		<Text>单位获得+40%战斗经验值。战斗单位每拥有一级 [ICON_PROMOTION] 晋升，+1 [ICON_STRENGTH] 战斗力。</Text>
+	</Replace>
+
+<!-- ===== 寡头政体：传承(accumulated)简述 ===== -->
+	<Replace Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_OLIGARCHY_XP1" Language="zh_Hans_CN">
+		<Text>单位获得+40%战斗经验值；战斗单位每拥有1级 [ICON_PROMOTION] 晋升+1 [ICON_STRENGTH] 战斗力。</Text>
+	</Replace>
+
+<!-- ===== 海军传统：海军单位+1移动力（解锁市政奖励） ===== -->
+	<Replace Tag="LOC_BBG_ABILITY_NAVAL_TRADITION_MOVEMENT_NAME" Language="zh_Hans_CN">
+		<Text>抢风航行</Text>
+	</Replace>
+	<Replace Tag="LOC_BBG_ABILITY_NAVAL_TRADITION_MOVEMENT_DESC" Language="zh_Hans_CN">
+		<Text>+1 [ICON_MOVEMENT] 移动力。</Text>
+	</Replace>
+
+<!-- ===== 海军传统市政描述：使者 + 海军单位+1移动力奖励 ===== -->
+	<Replace Tag="LOC_CIVIC_NAVAL_TRADITION_DESCRIPTION" Language="zh_Hans_CN">
+		<Text>奖励1位 [ICON_Envoy] 使者；海军单位+1 [ICON_MOVEMENT] 移动力。</Text>
+	</Replace>
+
+</LocalizedText>
 </GameData>

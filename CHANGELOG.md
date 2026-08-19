@@ -76,3 +76,43 @@
 | `CHANGELOG.md` | 新增（本文件） |
 
 > 说明：`CCB_EX`（内容本体）与 `CCBExpanded.modinfo` 属于独立仓库 `CCB_EX/`，不在本仓库提交范围内；`lang/chinese.xml.bak` 为本地备份，不入库。
+
+---
+
+## 2026-08-19｜P2：社区重做 / 相邻卡降强度 / 寡头重做 + 政体效果重分配
+
+### 🟢 P2-4｜社区(Neighborhood)重做
+- `sql/Base/Districts.sql`：社区每城 1 个、+2 食物基础产出、为全区域提供 +1 六项相邻加成（镜像 BBG）
+- 中文本地化：社区描述「+2 食物 / 标准相邻」+ 6 条「相邻社区」加成文本
+
+### 🟡 P2-1｜相邻卡降强度 + 替代卡
+- `sql/Base/Policies.sql`：自然哲学 / 工匠 / 城市宪章 / 海军基础设施，+100% 邻接 → **+50% + 固定基础产出**
+- 新增 **实证研究**（+100% 学院邻接）/ **能工巧匠**（+100% 工业区邻接），土木工程解锁，过时链衔接
+- 经济联盟前置市政 → 土木工程；并入 4 条中文
+
+### 🔵 P2-2｜寡头(OLIGARCHY)重做
+- `sql/Base/Government.sql`：删原版寡头修饰；legacy **+40% 经验**；战斗单位**每级晋升 +1 战力**（15 兵种类）
+- `sql/Base/LoadLast.sql`（**新建**）：近战 / 抗骑兵 / 海军近战 / 武将 / 武僧 基础战力 **+4**，政治哲学前 **-4** 修正
+- `sql/_utils.sql`：移植「假能力」基础设施（`BBG_UNIT_<晋升>_REQUIREMENTS` 动态生成，是「每级 +1 战力」的前置依赖）
+- `CCB.modinfo`：独立 `BBG_LoadLast` 块注册（LoadOrder 200000000，Criteria XP1_AND_XP2）+ 加入 `<Files>` 打包
+- 中文本地化：能力文本 + 固有加成/传承简述
+- 修正 BBG 原文本两处过时/不准确：`+20%经验`→`+40%`（代码实为 40）；「近战和海军单位」→「战斗单位」（实际覆盖 15 兵种类）
+- ⚠ 设计取舍：BBG 寡头原「非军事单位 +1 移动」**本次未带入寡头**，改作下方政体效果重分配
+
+### 🔧 政体效果重分配
+- **古典共和(Classical Republic)**：非军事单位（平民+支援）境内 +1 移动——仅 `GovernmentModifiers`，**不进传承**
+- **海军传统(Naval Tradition)市政**：海军单位 +1 移动（解锁奖励，能力「抢风航行」，绑 `CivicModifiers`）
+- 中文：古典共和固有加成文本、海军传统描述（使者 + 移动）、抢风航行能力文本
+
+### 📁 本次变更文件清单
+
+| 文件 | 变更 |
+|---|---|
+| `sql/Base/Districts.sql` | 社区重做 |
+| `sql/Base/Policies.sql` | 相邻卡重做 + 海军传统奖励 |
+| `sql/Base/Government.sql` | 寡头重做 + 古典共和移动 |
+| `sql/Base/LoadLast.sql` | 新增（寡头 +4 战力） |
+| `sql/_utils.sql` | 假能力基础设施 |
+| `CCB.modinfo` | 注册 LoadLast.sql |
+| `lang/chinese.xml` | 全部中文本地化 |
+| `CHANGELOG.md` | 本文件 |
