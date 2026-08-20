@@ -1544,6 +1544,8 @@
 
 
 		<!-- BBG Expanded -->
+		<File>sql/BBG_Expanded/Austria_Front.sql</File>
+		<File>sql/BBG_Expanded/Austria.sql</File>
 		<File>sql/BBG_Expanded/Vercingetorix.sql</File>
 		<File>sql/BBG_Expanded/Olympia.sql</File>
 		<File>sql/BBG_Expanded/Thule.sql</File>
@@ -1561,6 +1563,7 @@
 		<File>sql/BBG_Expanded/Finland.sql</File>
 		<File>sql/BBG_Expanded/Malaysia.sql</File>
 		<File>sql/BBG_Expanded/Switzerland.sql</File>
+		<File>sql/BBG_Expanded/TainoAnacaona.sql</File>
 		<File>sql/BBG_Expanded/PolandStanislaw.sql</File>
 		<!-- BBG Expanded lua -->
       	<File>lua/BBG_Expanded/Thule.lua</File>
