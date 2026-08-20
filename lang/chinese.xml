@@ -10204,5 +10204,232 @@
 		<Text>奖励1位 [ICON_Envoy] 使者；海军单位+1 [ICON_MOVEMENT] 移动力。</Text>
 	</Replace>
 
-</LocalizedText>
+
+		<!-- ===== BBG 中文合并 ===== -->
+
+		<Replace Tag="LOC_TRAIT_LEADER_JFD_NATIONAL_EDUCATION_NAME" Language="zh_Hans_CN">
+		            <Text>国家教育委员会</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_TRAIT_LEADER_JFD_NATIONAL_EDUCATION_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>位于军营及其建筑旁的战略资源和改良单元格获得额外产出：[NEWLINE][ICON_BULLET]军营：+1 [ICON_FOOD] 食物[NEWLINE][ICON_BULLET]兵营/马厩：+1 [ICON_CULTURE] 文化值[NEWLINE][ICON_BULLET]兵工厂：+1 [ICON_SCIENCE] 科技值[NEWLINE][ICON_BULLET]军事学院：+1 [ICON_PRODUCTION] 生产力</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_UNIT_JFD_UHLAN_NAME" Language="zh_Hans_CN">
+		            <Text>乌兰骑兵</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_UNIT_JFD_UHLAN_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>波兰文艺复兴时代特色轻骑兵单位，替代骑兵。获得+50%夹击加成。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_ABILITY_JFD_UHLAN_FLANKING_BONUS_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>额外夹击加成：+{1_Amount} [ICON_STRENGTH]战斗力。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_LEADER_JFD_STANISLAW_NAME" Language="zh_Hans_CN">
+		            <Text>斯坦尼斯瓦夫二世</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_MOD_JFD_POLAND_STANISLAW_II_DESCRIPTION" Language="zh_Hans_CN">
+		            <Text>------------------------------------[NEWLINE]领袖 —— 斯坦尼斯瓦夫二世[NEWLINE][NEWLINE]特性 —— 国民教育委员会[NEWLINE]若战略资源和改良设施与军营及其建筑相邻，则获得额外产出：[NEWLINE][ICON_BULLET]军营： +1 [ICON_FOOD]食物。[NEWLINE][ICON_BULLET]兵营/马厩：+1 [ICON_CULTURE]文化。[NEWLINE][ICON_BULLET]兵工厂： +1 [ICON_SCIENCE]科技值。[NEWLINE][ICON_BULLET]军事学院： +1 [ICON_PRODUCTION]生产力。[NEWLINE][NEWLINE]单位 —— 乌兰骑兵[NEWLINE]波兰文艺复兴时代特色轻骑兵单位，替代骑兵。拥有额外夹击加成。。[NEWLINE][NEWLINE]议程 —— 星期四晚宴[NEWLINE]欣赏拥有高 [ICON_CULTURE] 文化产出的文明。会尽可能招募伟人，并尊重同样重视伟人的文明。不喜欢忽视伟人赞助事业的文明。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_UNITS_PAGE_UNIT_JFD_UHLAN_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>乌兰骑兵是一种装备长枪、军刀与手枪的波兰轻骑兵单位，并于18至19世纪被俄罗斯、普鲁士与奥地利军队广泛采用。乌兰骑兵源自立陶宛境内的鞑靼移民后裔，最早的乌兰骑兵团于18世纪初由波兰立陶宛联邦组建。凭借高速机动性，以及摆脱了过去主导骑兵战争的沉重盔甲，乌兰骑兵很快因其灵活性与速度而声名远扬。他们既能执行侦察与袭扰任务，也能发动正面冲锋。如今，波兰武装部队仍保留着一支礼仪性质的乌兰骑兵团。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_LOADING_INFO_LEADER_JFD_STANISLAW" Language="zh_Hans_CN">
+		            <Text>两国共和国的高贵人民已经推举您——波尼亚托夫斯基家族的斯坦尼斯瓦夫——成为他们的新国王。如今，您的使命是在昔日“黄金自由”的传统与未来启蒙改革的需求之间寻求平衡。让有文化与学识之士环绕在您左右，后世必将如铭记奥古斯都一般铭记您的名字。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_KUDO_LEADER_JFD_STANISLAW_REASON_LEADS_PATRONAGE" Language="zh_Hans_CN">
+		            <Text>（你已招募了许多伟人。）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_KUDO_LEADER_JFD_STANISLAW_REASON_LEADS_CULTURE" Language="zh_Hans_CN">
+		            <Text>（你在文化领域表现卓越。）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_LEADER_JFD_STANISLAW_REASON_LAGS_PATRONAGE" Language="zh_Hans_CN">
+		            <Text>（你很少招募伟人。）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_TITLE" Language="zh_Hans_CN">
+		            <Text>斯坦尼斯瓦夫二世</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_SUBTITLE" Language="zh_Hans_CN">
+		            <Text>波兰国王、立陶宛大公</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_QUOTE" Language="zh_Hans_CN">
+		            <Text>“若想获得确信，首先必须学会怀疑。”</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+		            <Text>斯坦尼斯瓦夫·安东尼·波尼亚托夫斯基于1732年1月17日出生，其父为斯坦尼斯瓦夫·波尼亚托夫斯基，其母为康斯坦齐娅·恰尔托雷斯卡。波尼亚托夫斯基家族属于波兰最显赫的贵族世家之一。他先后接受母亲与私人教师的教育，其中包括俄国外交官赫尔曼·卡尔·冯·凯泽林。少年时期的他朋友不多，却培养出了贯穿终生的阅读兴趣。1748年，他首次前往西欧旅行，当时他随俄军向德意志地区进军。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+		            <Text>波尼亚托夫斯基的政治生涯很大程度上得益于他与强大的恰尔托雷斯基家族之间的亲属关系，以及该家族政治派系“家族党”的支持。1755年，“家族党”派遣他前往圣彼得堡，协助刚刚出任英国驻俄大使的查尔斯·汉伯里·威廉斯。在圣彼得堡，波尼亚托夫斯基结识了叶卡捷琳娜·阿列克谢耶芙娜——即后来的叶卡捷琳娜二世。二人很快成为情人。然而由于宫廷阴谋，他曾于1756年7月与1758年8月两度被迫离开圣彼得堡。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+		            <Text>1763年10月，波兰国王奥古斯特三世去世后，各方开始围绕新国王的选举展开谈判。叶卡捷琳娜支持波尼亚托夫斯基继位。俄国人为确保其当选，投入约250万卢布；波尼亚托夫斯基的支持者与反对者甚至爆发了小规模武装冲突。最终，俄军被部署在距离选举议会仅数公里之处。由于缺乏真正有力的竞争者，32岁的波尼亚托夫斯基于1764年9月7日在召集议会上以5584票当选国王。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+		            <Text>在1766年10月召开的议会（Sejm，意为“议会”或“大会”）上，波尼亚托夫斯基试图推行激进改革，以限制臭名昭著的“自由否决权”制度。然而，他遭到了保守派以及普鲁士、俄国外交使节的联合反对。随着“家族党”放弃支持，改革最终失败。与此同时，多个派系聚集于“巴尔联盟”旗帜之下，反对异见者、波尼亚托夫斯基以及俄国势力。在未能从西欧获得盟友后，波尼亚托夫斯基与“家族党”只能更加依赖俄国，而后者实际上已将波兰视作保护国。面对波兰的衰弱与持续混乱，奥地利、俄国与普鲁士决定进行军事干涉，以换取大规模领土让步。尽管波尼亚托夫斯基反对1772年的第一次瓜分波兰，但他无力阻止这一切。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+		            <Text>最终，波尼亚托夫斯基与议会接受了瓜分条约；与此同时，多项改革措施也得以通过。王权受到限制，议会建立了两个重要机构：负责持续执政的常设委员会，以及国民教育委员会。列强希望常设委员会比动荡不安的议会更容易控制，而事实上它也长期处于俄国影响之下。尽管如此，这仍是共和国治理体系的重要进步。新法令受到俄国担保，而这也给予俄国更多借口干涉波兰政治，只要相关法律遭到修改，俄国便会介入。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+		            <Text>在奥地利帝国与俄罗斯帝国对奥斯曼帝国发动战争期间，波尼亚托夫斯基试图让波兰加入奥俄同盟，但最终未能实现。不过，在随后1788至1792年的“四年议会”（又称“大议会”）期间，波尼亚托夫斯基转而支持改革派，并共同参与起草《1791年5月3日宪法》。这部宪法推行了激进改革。波尼亚托夫斯基本人曾评价它“主要以英国与美利坚合众国的制度为基础，同时避免了二者的缺陷与错误，并尽可能适应本国的特殊情况”。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_7" Language="zh_Hans_CN">
+		            <Text>不久之后，保守派波兰贵族成立“塔尔戈维察联盟”，试图推翻他们认为威胁了传统自由与特权的宪法。联盟成员与俄国女皇叶卡捷琳娜二世结盟，俄军随即进入波兰，波俄战争（亦称“保卫宪法战争”）爆发。议会决定将波兰军队扩编至十万人，但由于时间与财政不足，这一目标始终未能实现。波尼亚托夫斯基试图与俄国谈判，但毫无成果。1792年7月24日，他加入了塔尔戈维察联盟。然而，无论是否因为他的倒戈，波兰共和国都未能得救。他与改革派在国内与叶卡捷琳娜面前都失去了大部分影响力，而塔尔戈维察联盟最终也未能得胜。紧随其后的，是第二次瓜分波兰。面对无力回天的局势，波尼亚托夫斯基一度考虑退位，同时尽可能挽救部分改革成果。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_HISTORY_PARA_8" Language="zh_Hans_CN">
+		            <Text>波尼亚托夫斯基的计划最终因柯斯丘什科反俄起义而破灭。国王起初并未支持这场起义，但在起义爆发后，他认为自己已别无更体面的选择，于是转而支持它。起义失败，也标志着波兰立陶宛联邦的终结。波尼亚托夫斯基曾试图在起义失败后的短暂时期继续治理国家，但1794年12月2日，叶卡捷琳娜要求他离开华沙；1795年1月7日，他在俄军护送下离开首都，并短暂居住于格罗德诺。1795年10月24日，最后一次——即第三次瓜分波兰的条约签署。一个月零一天后，即11月25日，波尼亚托夫斯基签署退位诏书。他于1798年2月12日因中风逝世。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+		            <Text>斯坦尼斯瓦夫二世统治下的波兰巧妙结合了文化、科技与军事力量，并依靠其公民推动科学与文化的发展，其成果虽难以预测，却往往卓有成效。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_JFD_STANISLAW_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+		            <Text>与雅德维加的个人能力类似，斯坦尼斯瓦夫能够从每座城市修建军营区域中获益：除了获得周边地块外，完成军营还会随机提供一次尤里卡。同样地，建成剧院广场则会提供一次鼓舞。对文化与军事的重视并不会拖慢科技发展，因为斯坦尼斯瓦夫的文化建筑同样会提供少量科技值。如有需要，还可借助波兰独特市场建筑与国内贸易路线较为轻松地提升生产力与金币收入。中期安全则由特色单位“乌兰骑兵”保障——这是一支机动性极强的轻骑兵，擅长从侧翼重创敌军。整体玩法应围绕精细的城市与区域规划展开，理想情况下，每座城市都应拥有商业中心、剧院广场与军营区域。这样的基础将为整局游戏提供稳定而均衡的发展，并最终通向任意一种胜利方式。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>欢迎，欢迎，尊贵的来宾！宴席才刚刚摆好。我是斯坦尼斯瓦夫，这个王国的守护者。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>愿意来我的宫殿花园小坐吗？我向您保证，那是远离世间烦忧之地。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>妙极了！我的使节很快便会抵达，并记录下您的国土。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我提议交换关于彼此首都的信息。我们还有许多值得相互学习之处。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_GREETING_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>您好，尊贵的来宾。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我亲自接待了您的使团。他们将入住最上等的客房。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我的人民不希望外来势力干涉内政。您的使团已被遣返。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我已派遣一位使者前往您的首都，并献上我们最上等的烤雉鸡与香料利口酒。希望您会喜欢这些佳肴。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我与议会均同意此事。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我尚未得到议会批准，无法签署这项协议。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我的人民对开放边境协议表现出了兴趣。他们渴望旅行，并探索这广阔的世界。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我由衷接受。事实上，我原本也正想提出此事。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>至少现在还不行。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>长久以来，您一直是位令人愉快的伙伴。我们是否该向世界宣布彼此的友谊？</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>感谢您，万分感谢！</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我理解，但这仍让我感到遗憾。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>两国共和国希望在这危险莫测的世界中寻得一位坚定可靠的盟友。您愿意成为这样的人吗？</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_KUDO_EXIT_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我的宫殿永远向像您这样开明睿智的人敞开。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_EXIT_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>您吓坏了我的孔雀，真是个粗鄙无知的家伙。离开我的草坪。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>若您以为挥舞军刀便不会遭到我国人民反抗，那您可大错特错了。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_JFD_FREDERICK_ANY}</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_JFD_FREDERICK_ANY}</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>这绝不能被容忍。您背叛的消息很快便会通过小册子传遍全国。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我已无法继续容忍您卑劣的行径。我的耐心已经耗尽。（谴责你）</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>既然如此，我会立即向议会提出征收战时税赋的议案。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>议会已经决定，我们两国将进入战争状态。做好准备吧。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>议会已经批准了我们两国之间的和平条约。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>议会绝不会接受如此屈辱的条件。战争仍将继续。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>我们的人民已经厌倦战争。让我们放下武器，重建家园吧。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>若战败降临，我将退位。王冠如今归您所有。</Text>
+		        </Replace>
+
+		<Replace Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_JFD_STANISLAW_ANY" Language="zh_Hans_CN">
+		            <Text>[LOC_DIPLO_DEFEAT_FROM_AI_LEADER_JFD_STANISLAW_ANY]</Text>
+		        </Replace>
+
+	</LocalizedText>
 </GameData>

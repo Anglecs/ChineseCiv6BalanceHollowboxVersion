@@ -116,3 +116,40 @@
 | `CCB.modinfo` | 注册 LoadLast.sql |
 | `lang/chinese.xml` | 全部中文本地化 |
 | `CHANGELOG.md` | 本文件 |
+
+---
+
+## 2026-08-20｜P2-8：引入「波兰·斯坦尼斯瓦夫」（第二领袖）
+
+### 📦 整合来源
+
+| 内容 | 来源 |
+|---|---|
+| 内容本体 | BBG_EX `Europe/PolandStanislaw/` → CCB_EX |
+| 平衡层 SQL | BBG `sql/BBG_Expanded/PolandStanislaw.sql` → CCB |
+| 中文 | BBG `lang/chinese.xml`（56 条，JFD 前缀） |
+
+### 平衡层（本仓库）
+
+- `sql/BBG_Expanded/PolandStanislaw.sql`（新增）：乌兰骑兵 BaseMoves=5 / Cost=330、侧翼加成 100%→50%、领袖特质重做为「军营/马厩相邻战略资源产出 +1 粮/文/科/产」
+- 补齐缺失依赖 `BBG_PLOT_IS_ADJACENT_ENCAMPMENT`（源自 BBG `Base/Kongo.sql`，CCB 原本没有）
+- `CCB.modinfo`：在 `BBG_Expanded_WIP` / `BBG_Expanded_Release` 两块 + `<Files>` 段注册
+
+### 内容本体（CCB_EX 仓库，见其 CHANGELOG）
+
+- `Europe/PolandStanislaw/`（新增）；`modinfoCombiner.py` 注册并重新生成 `CCBExpanded.modinfo`
+
+### 中文本地化
+
+- 并入 56 条（`LOC_LEADER_JFD_STANISLAW` / `LOC_UNIT_JFD_UHLAN` / `LOC_TRAIT_LEADER_JFD_NATIONAL_EDUCATION` / 外交 pedia 等），与 BBG 集合精确一致（0 缺失 / 0 多余）
+- `dev_script/merge_bbg_lang.py`：增加 JFD 前缀白名单
+
+### 📁 变更文件清单
+
+| 文件 | 变更 |
+|---|---|
+| `sql/BBG_Expanded/PolandStanislaw.sql` | 新增 |
+| `CCB.modinfo` | 注册 |
+| `lang/chinese.xml` | 并入 56 条波兰中文 |
+| `dev_script/merge_bbg_lang.py` | JFD 白名单 |
+| `CHANGELOG.md` | 本文件 |

@@ -23,6 +23,8 @@ KEYS = [
     "GREAT_PERSON_INDIVIDUAL_AUSTRIA",
     # 泰诺
     "CVS_TAINO", "CVS_ANACAONA", "CVS_ROMANIA", "TAINO", "ANACAONA",
+    # 波兰·斯坦尼斯瓦夫（JFD 第二领袖）
+    "JFD_STANISLAW", "JFD_UHLAN", "JFD_NATIONAL_EDUCATION", "JFD_POLAND",
 ]
 
 # 泰诺专属的山 / 河 / 城市名（tag 不含 CVS_TAINO 前缀）
@@ -104,7 +106,7 @@ def main():
     nl = newline_of(CCB)
     block_lines = []
     block_lines.append("")
-    block_lines.append("\t\t<!-- ===== 奥地利 (BBG 中文) ===== -->")
+    block_lines.append("\t\t<!-- ===== BBG 中文合并 ===== -->")
     block_lines.append("")
     for order, tag, block in new_entries:
         # 去掉块首尾空白，保留内部结构；统一缩进为两个 Tab（与 CCB 一致）
