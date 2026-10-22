@@ -6,15 +6,15 @@
 <!-- <Mod id="8af4fe8e-5406-7d72-d9d6-a8f5d1b66e05" version="1505"> -->
 
 <!-- WIP ModID -->
-<Mod id="8af4fe8e-5406-7d72-d9d6-a8f5d1b66e08" version="1300">
+<Mod id="87752511-83c2-4c1d-9637-c24afb72d55a" version="1000">
 	<Properties>
 		<!-- <Name>CCB BETA 1.5e</Name> -->
-		<Name>CCB WIP</Name>
-		<Version>1505</Version>
+		<Name>CCB HBV</Name>
+		<Version>1000</Version>
 		<Description>
-			中国特色平衡模组，取代BBG。
+			个人特化版（Hollowbox Version）。基于 CCB 1.6 与 BBG 7.5.12 整合的中国特色平衡模组，改动以个人游戏体验为准。
 		</Description>
-		<Teaser>中国特色平衡模组，取代BBG。</Teaser>
+		<Teaser>CCB 个人特化版（Hollowbox Version）</Teaser>
 		<Authors>github.com/Z-Vanadium/ChineseCiv6Balance</Authors>
 		<SpecialThanks>GLaYD, Violet, 千川白浪，Vanadium，煎包，猪脚，gDot，Alan, 小闹钟，以及bbg制作组以前的努力</SpecialThanks>
 		<CompatibleVersions>2.0</CompatibleVersions>
@@ -989,6 +989,8 @@
 			<Criteria>DLC_Macedon_Persia</Criteria>
 			<Criteria>Byzantium_Gaul</Criteria>
 			<Criteria>GranColombia_Maya</Criteria>
+			<File>sql/BBG_Expanded/Austria_Front.sql</File>
+			<File>sql/BBG_Expanded/Austria.sql</File>
 			<File>sql/BBG_Expanded/Vercingetorix.sql</File>
 			<File>sql/BBG_Expanded/Olympia.sql</File>
 			<File>sql/BBG_Expanded/Thule.sql</File>
@@ -1004,6 +1006,8 @@
 			<File>sql/BBG_Expanded/Finland.sql</File>
 			<File>sql/BBG_Expanded/Malaysia.sql</File>
 			<File>sql/BBG_Expanded/Switzerland.sql</File>
+			<File>sql/BBG_Expanded/TainoAnacaona.sql</File>
+			<File>sql/BBG_Expanded/PolandStanislaw.sql</File>
 		</UpdateDatabase>
 		<!-- I don't know how to do an OR -->
 		<UpdateDatabase id="BBG_Expanded_Release">
@@ -1016,6 +1020,8 @@
 			<Criteria>DLC_Macedon_Persia</Criteria>
 			<Criteria>Byzantium_Gaul</Criteria>
 			<Criteria>GranColombia_Maya</Criteria>
+			<File>sql/BBG_Expanded/Austria_Front.sql</File>
+			<File>sql/BBG_Expanded/Austria.sql</File>
 			<File>sql/BBG_Expanded/Vercingetorix.sql</File>
 			<File>sql/BBG_Expanded/Olympia.sql</File>
 			<File>sql/BBG_Expanded/Thule.sql</File>
@@ -1031,6 +1037,8 @@
 			<File>sql/BBG_Expanded/Finland.sql</File>
 			<File>sql/BBG_Expanded/Malaysia.sql</File>
 			<File>sql/BBG_Expanded/Switzerland.sql</File>
+			<File>sql/BBG_Expanded/TainoAnacaona.sql</File>
+			<File>sql/BBG_Expanded/PolandStanislaw.sql</File>
 		</UpdateDatabase>
 
 		<UpdateDatabase>
@@ -1306,6 +1314,14 @@
 			</Properties>
 			<File>MABC/NEW_ADJACENCY_BONUS_BY_RUIVO_CORE_INSERT.sql</File>
 		</UpdateDatabase>
+		<!-- XP1 and XP2 LoadLast (oligarchy +4 combat, must load after Expanded too) -->
+		<UpdateDatabase id="BBG_LoadLast">
+			<Properties>
+				<LoadOrder>200000000</LoadOrder>
+			</Properties>
+			<Criteria>XP1_AND_XP2</Criteria>
+			<File>sql/Base/LoadLast.sql</File>
+		</UpdateDatabase>
 		<ImportFiles id="MODULES">
 			<File>MABC/RUIVO_STAT_MODULE_GP.lua</File>
 		</ImportFiles>
@@ -1387,6 +1403,7 @@
 		<File>sql/Base/Sumer.sql</File>
 		<File>sql/Base/Units.sql</File>
 		<File>sql/Base/Wonders.sql</File>
+		<File>sql/Base/LoadLast.sql</File>
 		<!-- City States-->
 		<File>sql/CityStates/Chinguetti.sql</File>
 		<File>sql/CityStates/CityStates.sql</File>
@@ -1527,6 +1544,8 @@
 
 
 		<!-- BBG Expanded -->
+		<File>sql/BBG_Expanded/Austria_Front.sql</File>
+		<File>sql/BBG_Expanded/Austria.sql</File>
 		<File>sql/BBG_Expanded/Vercingetorix.sql</File>
 		<File>sql/BBG_Expanded/Olympia.sql</File>
 		<File>sql/BBG_Expanded/Thule.sql</File>
@@ -1544,6 +1563,8 @@
 		<File>sql/BBG_Expanded/Finland.sql</File>
 		<File>sql/BBG_Expanded/Malaysia.sql</File>
 		<File>sql/BBG_Expanded/Switzerland.sql</File>
+		<File>sql/BBG_Expanded/TainoAnacaona.sql</File>
+		<File>sql/BBG_Expanded/PolandStanislaw.sql</File>
 		<!-- BBG Expanded lua -->
       	<File>lua/BBG_Expanded/Thule.lua</File>
       	<File>lua/BBG_Expanded/Te_Kinich.lua</File>

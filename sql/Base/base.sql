@@ -11,6 +11,8 @@ UPDATE GlobalParameters SET Value=0.5 WHERE Name='TRADE_ROUTE_TRANSPORTATION_EFF
 -- 27/02/25 Combat RNG removed (base damage was 24, and max extra 12, meaning extra damage could go from 24 to 36)
 UPDATE GlobalParameters SET Value=0 WHERE Name='COMBAT_MAX_EXTRA_DAMAGE';
 UPDATE GlobalParameters SET Value=30 WHERE Name='COMBAT_BASE_DAMAGE';
+-- 2026/08/18 与 BBG 对齐：单次战斗经验上限从原版上调至 10
+UPDATE GlobalParameters SET Value=10 WHERE Name='EXPERIENCE_MAXIMUM_ONE_COMBAT';
 
 --==============================================================
 --******				S  C  O  R  E				  	  ******
